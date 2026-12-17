@@ -1161,22 +1161,41 @@
        MODAL A: ADAPTIVE HD THEATER LIGHTBOX (FOR MOTION & UGC VIDEOS)
        ======================================================================== -->
   <div id="video-theater-modal"
-    class="fixed inset-0 z-50 hidden items-center justify-center bg-black/90 backdrop-blur-md p-3 sm:p-6">
-    <div
-      class="relative w-full max-w-5xl rounded-2xl bg-[#161619] border border-[#26262B] shadow-2xl overflow-y-auto lg:overflow-hidden flex flex-col lg:flex-row max-h-[92vh]">
+    class="fixed inset-0 z-50 hidden items-center justify-center bg-black/90 backdrop-blur-md p-2.5 sm:p-6">
+    <div id="theater-scroll-shell"
+      class="relative w-full max-w-5xl rounded-2xl bg-[#161619] border border-[#26262B] shadow-2xl overflow-y-auto lg:overflow-hidden overscroll-contain flex flex-col lg:flex-row max-h-[92vh]">
 
+      <!-- Mobile Sticky Top Bar (Always Reachable Close Button While Scrolling) -->
+      <div
+        class="lg:hidden sticky top-0 z-40 px-4 py-3 bg-[#0C0C0E]/95 backdrop-blur-md border-b border-[#26262B] flex items-center justify-between shrink-0">
+        <span class="font-mono text-[10px] font-bold uppercase tracking-[0.18em] text-zinc-400">
+          Project Preview
+        </span>
+        <button onclick="closeVideoTheater()" aria-label="Close video player"
+          class="w-8 h-8 rounded-full bg-[#161619] hover:bg-white hover:text-[#0C0C0E] border border-[#26262B] text-white flex items-center justify-center text-xs transition-colors cursor-pointer">
+          ✕
+        </button>
+      </div>
+
+      <!-- Desktop Floating Close Button -->
       <button onclick="closeVideoTheater()" aria-label="Close video player"
-        class="absolute top-3 right-3 sm:top-4 sm:right-4 z-40 w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-[#0C0C0E]/90 hover:bg-white hover:text-[#0C0C0E] border border-[#26262B] text-white flex items-center justify-center transition-colors cursor-pointer">
+        class="hidden lg:flex absolute top-4 right-4 z-40 w-10 h-10 rounded-full bg-[#0C0C0E]/90 hover:bg-white hover:text-[#0C0C0E] border border-[#26262B] text-white items-center justify-center transition-colors cursor-pointer">
         ✕
       </button>
 
-      <!-- Left Stage: Dynamically Adapts to 1:1, 9:16, or 16:9 (Zero Control Overlap on Mobile & Desktop) -->
+      <!-- Left Stage: Dynamically Adapts to 1:1, 9:16, or 16:9 (One Continuous Scroll on Mobile) -->
       <div
-        class="lg:flex-1 bg-[#0C0C0E] flex flex-col items-center justify-center gap-3.5 px-4 pt-14 pb-4 sm:p-6 lg:p-7 shrink-0 lg:shrink relative">
+        class="lg:flex-1 bg-[#0C0C0E] flex flex-col items-center justify-center gap-3.5 px-4 py-4 sm:p-6 lg:p-7 shrink-0 lg:shrink relative">
         <div class="w-full flex items-center justify-center">
           <div id="theater-stage-box"
             class="relative overflow-hidden rounded-xl bg-[#161619] border border-[#26262B] flex items-center justify-center">
             <video id="theater-video-el" onclick="toggleTheaterPlay()" class="w-full h-full object-contain hidden cursor-pointer" playsinline webkit-playsinline loop></video>
+
+            <!-- Subtle Buffering Spinner -->
+            <div id="theater-loader"
+              class="hidden pointer-events-none absolute inset-0 z-20 items-center justify-center bg-[#0C0C0E]/45">
+              <div class="w-7 h-7 rounded-full border-2 border-white/20 border-t-[#5B8DEF] animate-spin"></div>
+            </div>
 
             <!-- Interactive Demo Fallback Stage (Active when videoUrl is empty) -->
             <div id="theater-fallback-el"
@@ -1224,9 +1243,9 @@
         </div>
       </div>
 
-      <!-- Right Sidebar: Production Breakdown & CTA -->
+      <!-- Right Sidebar: Production Breakdown & CTA (Flows Continuously on Mobile, Scrolls Independently on Desktop) -->
       <div
-        class="w-full lg:w-[370px] p-6 sm:p-8 border-t lg:border-t-0 lg:border-l border-[#26262B] flex flex-col justify-between overflow-y-auto bg-[#161619]">
+        class="w-full lg:w-[370px] p-5 sm:p-7 lg:p-8 border-t lg:border-t-0 lg:border-l border-[#26262B] flex flex-col justify-between shrink-0 lg:shrink lg:overflow-y-auto bg-[#161619]">
         <div>
           <div class="flex items-center gap-2 mb-3">
             <span id="tm-tag" class="px-2.5 py-1 rounded bg-[#1E3A8A] text-white font-mono text-[11px] font-bold">
@@ -2197,13 +2216,14 @@
         : buildDefaultSteps(item);
       selectTheaterStep(0);
 
-      // Adapt stage aspect ratio (1:1, 9:16, or 16:9) with strict height caps so controls never overlap on mobile
+      // Adapt stage aspect ratio (1:1, 9:16, or 16:9) — compact on mobile so details peek below and scroll continuously
+      const isMobileViewport = window.innerWidth < 1024;
       theaterStageBox.style.width = '';
       theaterStageBox.style.height = '';
       theaterStageBox.style.maxWidth = '100%';
       theaterStageBox.style.maxHeight = '';
       if (item.aspect === '9:16') {
-        theaterStageBox.style.height = 'min(52vh, 480px)';
+        theaterStageBox.style.height = isMobileViewport ? 'min(44vh, 380px)' : 'min(62vh, 520px)';
         theaterStageBox.style.width = 'auto';
         theaterStageBox.style.aspectRatio = '9 / 16';
       } else if (item.aspect === '16:9') {
@@ -2211,11 +2231,14 @@
         theaterStageBox.style.height = 'auto';
         theaterStageBox.style.aspectRatio = '16 / 9';
       } else {
-        theaterStageBox.style.width = 'min(100%, 420px)';
+        theaterStageBox.style.width = isMobileViewport ? 'min(100%, 340px)' : 'min(100%, 440px)';
         theaterStageBox.style.height = 'auto';
-        theaterStageBox.style.maxHeight = 'min(52vh, 420px)';
+        theaterStageBox.style.maxHeight = isMobileViewport ? 'min(44vh, 340px)' : 'min(58vh, 440px)';
         theaterStageBox.style.aspectRatio = '1 / 1';
       }
+
+      const theaterShell = document.getElementById('theater-scroll-shell');
+      if (theaterShell) theaterShell.scrollTop = 0;
 
       if (item.videoUrl && item.videoUrl.trim() !== '') {
         theaterFallbackEl.classList.add('hidden');
@@ -2281,6 +2304,18 @@
         target.webkitRequestFullscreen();
       }
     }
+
+    const theaterLoader = document.getElementById('theater-loader');
+    const setTheaterLoading = (loading) => {
+      if (!theaterLoader) return;
+      theaterLoader.classList.toggle('hidden', !loading);
+      theaterLoader.classList.toggle('flex', loading);
+    };
+    theaterVideoEl.addEventListener('loadstart', () => setTheaterLoading(true));
+    theaterVideoEl.addEventListener('waiting', () => setTheaterLoading(true));
+    theaterVideoEl.addEventListener('canplay', () => setTheaterLoading(false));
+    theaterVideoEl.addEventListener('playing', () => setTheaterLoading(false));
+    theaterVideoEl.addEventListener('error', () => setTheaterLoading(false));
 
     theaterVideoEl.addEventListener('timeupdate', () => {
       if (!theaterVideoEl.duration) return;
