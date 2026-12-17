@@ -1,0 +1,9 @@
+# Local video copies (served from Cloudflare R2 in production)
+assets/videos/
+
+# Local HyperFrames source compositions & backup originals (not needed for live web deploy)
+hero-reel/
+og-card/
+assets/austin-portrait-original.png
+.DS_Store
+Thumbs.db

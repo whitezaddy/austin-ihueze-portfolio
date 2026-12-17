@@ -1,0 +1,2716 @@
+<!DOCTYPE html>
+<html lang="en" class="dark scroll-smooth">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Austin Ihueze Ugocha | Motion &amp; UGC Creator &amp; Full-Stack Web Developer</title>
+  <meta name="description"
+    content="Portfolio of Austin Ihueze Ugocha: Motion &amp; UGC Commercial Creator and Full-Stack Web Developer (React, Next.js, TypeScript, Python, HyperFrames, GSAP)." />
+  <meta name="theme-color" content="#0C0C0E" />
+
+  <!-- Custom Studio Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+
+  <!-- OpenGraph / Social Launch Card -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Austin Ihueze Ugocha | Motion &amp; UGC Creator &amp; Full-Stack Web Developer" />
+  <meta property="og:description"
+    content="High-definition motion &amp; UGC brand commercials and responsive full-stack web applications." />
+  <meta property="og:image" content="assets/og-card.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Austin Ihueze Ugocha | Motion &amp; UGC Creator &amp; Full-Stack Web Developer" />
+  <meta name="twitter:description"
+    content="High-definition motion &amp; UGC brand commercials and responsive full-stack web applications." />
+  <meta name="twitter:image" content="assets/og-card.png" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- GSAP -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+
+  <!-- Google Fonts: Plus Jakarta Sans, Inter & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['"Plus Jakarta Sans"', 'sans-serif'],
+            sans: ['Inter', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          },
+          colors: {
+            obsidian: {
+              bg: '#0C0C0E',
+              card: '#161619',
+              elevated: '#1E1E22',
+              border: '#26262B',
+            },
+            navy: '#1E3A8A',
+            navyLight: '#5B8DEF'
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* ==========================================================================
+       SWISS DARK EDITORIAL — FLAT MATTE SURFACES, ZERO GRADIENTS OR NEON GLOWS
+       ========================================================================== */
+    :root {
+      --bg-canvas: #0C0C0E;
+      --bg-card: #161619;
+      --bg-elevated: #1E1E22;
+      --border-hairline: #26262B;
+      --border-strong: #3A3A42;
+      --accent-signal: #1E3A8A;
+    }
+
+    body {
+      background-color: var(--bg-canvas);
+      color: #F4F4F5;
+      font-family: 'Inter', sans-serif;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Crisp Architectural Background Grid (Subtle Flat Hairlines) */
+    .ambient-grid {
+      background-image:
+        linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+      background-size: 64px 64px;
+    }
+
+    /* Solid Matte Top Header */
+    .glass-nav {
+      background: #0C0C0E;
+      border-bottom: 1px solid var(--border-hairline);
+    }
+
+    /* Flat Architectural Bento Cards */
+    .bento-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-hairline);
+      border-radius: 16px;
+      transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.25s ease, background-color 0.25s ease;
+    }
+
+    .bento-card:hover {
+      transform: translateY(-3px);
+      background: var(--bg-elevated);
+      border-color: var(--border-strong);
+    }
+
+    /* Dual-Track Gateway Interactive Cards (Strictly Flat) */
+    .track-gateway-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-hairline);
+      border-radius: 20px;
+      transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.25s ease, background-color 0.25s ease;
+    }
+
+    .track-gateway-card:hover {
+      transform: translateY(-4px);
+      background: var(--bg-elevated);
+    }
+
+    .track-motion:hover {
+      border-color: var(--accent-signal);
+    }
+
+    .track-fullstack:hover {
+      border-color: #FFFFFF;
+    }
+
+    /* ==========================================================================
+       OVERVIEW SWISS EDITORIAL PORTRAIT & MONOCHROME MOTION BACKDROP
+       ========================================================================== */
+    .hero-kinetic-grid {
+      background-image:
+        linear-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+      background-size: 72px 72px;
+      animation: kineticGridDrift 32s linear infinite;
+      will-change: transform;
+    }
+
+    @keyframes kineticGridDrift {
+      0% {
+        transform: translate3d(0, 0, 0);
+      }
+
+      100% {
+        transform: translate3d(72px, 72px, 0);
+      }
+    }
+
+    /* Editorial Portrait Bottom-Fade Mask (Sharp & Clean Merge into #0C0C0E) */
+    .hero-portrait-mask {
+      -webkit-mask-image: linear-gradient(to top, transparent 0%, rgba(0, 0, 0, 0.85) 14%, black 28%, black 100%);
+      mask-image: linear-gradient(to top, transparent 0%, rgba(0, 0, 0, 0.85) 14%, black 28%, black 100%);
+    }
+
+    .hero-portrait-img {
+      filter: contrast(1.1) brightness(1.03) grayscale(100%);
+      transform-origin: 55% 65%;
+      image-rendering: -webkit-optimize-contrast;
+    }
+
+    /* Flat Ambient Motion Frames (Low-Opacity, GPU-Accelerated) */
+    .hero-motion-frame {
+      will-change: transform;
+    }
+
+    .hero-word {
+      display: inline-block;
+      will-change: transform, opacity, filter;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+
+      .hero-kinetic-grid,
+      .anim-float,
+      .anim-scan {
+        animation: none !important;
+      }
+    }
+
+    /* Live Animated Card Loops */
+    @keyframes floatSlow {
+
+      0%,
+      100% {
+        transform: translateY(0px);
+      }
+
+      50% {
+        transform: translateY(-6px);
+      }
+    }
+
+    @keyframes scanLine {
+      0% {
+        transform: translateY(-100%);
+      }
+
+      100% {
+        transform: translateY(300%);
+      }
+    }
+
+    .anim-float {
+      animation: floatSlow 4.5s ease-in-out infinite;
+    }
+
+    /* Live Auto-Hovering Video Ad Showreel Stage */
+    @keyframes showreelMarquee {
+      0% { transform: translate3d(0, 0, 0); }
+      100% { transform: translate3d(-50%, 0, 0); }
+    }
+
+    @keyframes showreelHoverBob {
+      0%, 100% { transform: translate3d(0, -10px, 0) rotate(var(--tilt, -2deg)); }
+      50% { transform: translate3d(0, 12px, 0) rotate(calc(var(--tilt, -2deg) * -1)); }
+    }
+
+    .showreel-marquee-track {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      width: max-content;
+      animation: showreelMarquee 38s linear infinite;
+      will-change: transform;
+    }
+
+    .showreel-stage-wrap:hover .showreel-marquee-track {
+      animation-play-state: paused;
+    }
+
+    .showreel-float-card {
+      animation: showreelHoverBob var(--bob-dur, 5.5s) ease-in-out infinite;
+      animation-delay: var(--bob-delay, 0s);
+      will-change: transform;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .showreel-marquee-track,
+      .showreel-float-card {
+        animation: none !important;
+      }
+    }
+
+    .anim-scan {
+      animation: scanLine 3.6s linear infinite;
+    }
+
+    /* Custom Range Scrubber inside HD Theater Modal */
+    input[type="range"].cinema-scrubber {
+      -webkit-appearance: none;
+      appearance: none;
+      background: rgba(255, 255, 255, 0.16);
+      height: 5px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+
+    input[type="range"].cinema-scrubber::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background: #FFFFFF;
+      box-shadow: 0 0 10px rgba(255, 255, 255, 0.6);
+      cursor: pointer;
+    }
+  </style>
+</head>
+
+<body class="selection:bg-[#1E3A8A] selection:text-white">
+
+  <!-- Flat Architectural Grid Canvas (Zero Neon Glow Blobs) -->
+  <div class="fixed inset-0 pointer-events-none z-0">
+    <div class="absolute inset-0 ambient-grid"></div>
+  </div>
+
+  <!-- ========================================================================
+       1. PERSISTENT TOP NAVIGATION BAR (TRACK SWITCHER + HIRE CTA)
+       ======================================================================== -->
+  <header class="sticky top-0 z-40 glass-nav">
+    <div class="max-w-7xl mx-auto px-4 sm:px-8 py-3.5 flex flex-wrap items-center justify-between gap-3">
+      <!-- Left: Brand Identity (Name Only — Returns to Overview) -->
+      <button onclick="switchView('overview')" class="text-left group cursor-pointer">
+        <span
+          class="font-display font-bold text-sm sm:text-base tracking-tight text-white group-hover:text-zinc-300 transition-colors block leading-none">
+          Austin Ihueze Ugocha
+        </span>
+      </button>
+
+      <!-- Right: Direct Contact CTA -->
+      <div class="flex items-center gap-2.5">
+        <button onclick="switchView('contact')"
+          class="px-4 py-2.5 rounded-lg bg-[#1E3A8A] hover:bg-white text-white hover:text-[#0C0C0E] font-display font-extrabold text-xs sm:text-sm transition-colors cursor-pointer">
+          Contact
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="relative z-10">
+
+    <!-- ======================================================================
+         VIEW 1: ENTRY GATEWAY (`Overview` — Swiss Dark Editorial Hero)
+         ====================================================================== -->
+    <section id="view-overview" class="view-section relative overflow-hidden">
+
+      <!-- ====================================================================
+           LAYER 1 & 2: MONOCHROME MOTION BACKDROP + EDITORIAL PORTRAIT
+           ==================================================================== -->
+      <div id="overview-hero-backdrop" aria-hidden="true"
+        class="pointer-events-none select-none absolute inset-0 z-0 overflow-hidden">
+
+        <!-- Optional Muted Background Showreel Loop (16:9 Fit on Mobile — No Cropped Zoom, Full Cover on Desktop) -->
+        <div
+          class="absolute inset-x-0 top-10 sm:top-0 aspect-video sm:aspect-auto sm:h-[600px] lg:h-[700px] overflow-hidden"
+          style="-webkit-mask-image: linear-gradient(to bottom, transparent 0%, black 16%, black 80%, transparent 100%); mask-image: linear-gradient(to bottom, transparent 0%, black 16%, black 80%, transparent 100%);">
+          <video id="hero-reel-video"
+            class="hidden w-full h-full object-contain sm:object-cover object-center opacity-[0.14] grayscale contrast-125"
+            autoplay muted loop playsinline webkit-playsinline preload="auto"></video>
+        </div>
+
+        <!-- Low-Opacity GPU-Accelerated Drifting Architectural Grid -->
+        <div class="absolute inset-0 opacity-[0.15]">
+          <div class="absolute -inset-24 hero-kinetic-grid"></div>
+        </div>
+
+        <!-- Subtle Flat Monochrome Motion Wireframes in Depth (Parallax-Reactive) -->
+        <div class="hidden md:block absolute inset-0 max-w-7xl mx-auto opacity-[0.16]">
+          <!-- Frame A: Editorial Keyframe Timeline -->
+          <div
+            class="hero-motion-frame hero-parallax-deep absolute top-14 left-[42%] w-64 rounded-xl bg-[#161619] border border-[#2E2E35] p-3.5">
+            <div class="flex items-center justify-between mb-2">
+              <span class="font-mono text-[9px] text-[#5B8DEF] tracking-widest">HYPERFRAMES // 01</span>
+              <span class="font-mono text-[9px] text-zinc-400">30 FPS</span>
+            </div>
+            <div class="space-y-1.5">
+              <div class="h-1.5 rounded-sm bg-[#26262B] overflow-hidden">
+                <div class="h-full w-4/5 bg-white"></div>
+              </div>
+              <div class="h-1.5 rounded-sm bg-[#26262B] overflow-hidden">
+                <div class="h-full w-3/5 bg-[#1E3A8A] ml-6"></div>
+              </div>
+              <div class="h-1.5 rounded-sm bg-[#26262B] overflow-hidden">
+                <div class="h-full w-2/3 bg-zinc-400 ml-3"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Frame B: Vertical 9:16 Wireframe -->
+          <div
+            class="hero-motion-frame hero-parallax-mid absolute top-[320px] -left-4 w-36 h-52 rounded-xl bg-[#161619] border border-[#2E2E35] p-3">
+            <div class="w-8 h-1 bg-[#1E3A8A] mb-3"></div>
+            <div class="h-24 rounded-lg bg-[#0C0C0E] border border-[#26262B] mb-2.5"></div>
+            <div class="h-1.5 w-20 bg-white/40 mb-1.5"></div>
+            <div class="h-1.5 w-14 bg-zinc-600"></div>
+          </div>
+
+          <!-- Frame C: Engineering Spec Block -->
+          <div
+            class="hero-motion-frame hero-parallax-deep absolute top-[430px] left-[46%] w-56 rounded-xl bg-[#161619] border border-[#2E2E35] p-3.5">
+            <div class="flex items-center gap-1.5 mb-2">
+              <span class="w-2 h-2 rounded-full bg-[#1E3A8A]"></span>
+              <span class="font-mono text-[9px] text-zinc-300">API // NEXT.JS</span>
+            </div>
+            <div class="h-1.5 w-4/5 bg-white/30 mb-1.5"></div>
+            <div class="h-1.5 w-3/5 bg-zinc-600"></div>
+          </div>
+        </div>
+
+        <!-- Editorial Portrait Hero Backdrop (Desktop Right / Center-Right Anchor) -->
+        <div class="hidden lg:block absolute inset-x-0 top-0 max-w-7xl mx-auto h-[600px]">
+          <div id="hero-portrait-parallax"
+            class="absolute right-2 xl:right-6 top-4 w-[500px] xl:w-[540px] h-[540px] flex items-end justify-end">
+            <!-- Breathing Scale & Edge-Masked Portrait Cutout -->
+            <div id="hero-portrait-breath"
+              class="hero-portrait-mask relative w-full h-full flex items-end justify-center opacity-55 sm:opacity-80 lg:opacity-100">
+              <img id="hero-portrait-img" src="assets/austin-portrait.png" alt="" fetchpriority="high" decoding="async"
+                class="hero-portrait-img w-full h-full object-contain object-bottom" />
+
+              <!-- Clean Architectural Fallback (Active Only If Portrait File Is Missing) -->
+              <div id="hero-portrait-fallback"
+                class="hidden w-[300px] sm:w-[380px] h-[380px] sm:h-[460px] rounded-2xl bg-[#161619] border border-[#26262B] flex-col items-center justify-center relative overflow-hidden mb-10">
+                <div class="absolute inset-0 ambient-grid opacity-50"></div>
+                <span
+                  class="relative z-10 font-display font-extrabold text-7xl tracking-tighter text-white/15 select-none">AU</span>
+                <span class="relative z-10 mt-3 font-mono text-[10px] uppercase tracking-[0.25em] text-zinc-400">
+                  PORTRAIT SLOT • ASSETS/AUSTIN-PORTRAIT.PNG
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Solid Matte Charcoal Readability Scrims (Left & Bottom Only — Portrait Stays 100% Clear) -->
+        <div class="absolute inset-0"
+          style="background:
+            linear-gradient(90deg, #0C0C0E 0%, rgba(12, 12, 14, 0.9) 42%, rgba(12, 12, 14, 0) 64%),
+            linear-gradient(180deg, rgba(12, 12, 14, 0) 0%, rgba(12, 12, 14, 0) 48%, rgba(12, 12, 14, 0.78) 66%, #0C0C0E 84%);"></div>
+      </div>
+
+      <!-- ====================================================================
+           FOREGROUND CONTENT: EDITORIAL HERO + DUAL-TRACK GATEWAY CARDS
+           ==================================================================== -->
+      <div class="relative z-10 max-w-7xl mx-auto px-5 sm:px-8 pt-10 pb-20 sm:pt-16 lg:pt-20 sm:pb-24">
+
+        <!-- Left-Anchored Editorial Hero Introduction (Portrait Stacks Above on Mobile, Frames Right on Desktop) -->
+        <div class="max-w-2xl lg:max-w-[660px] mb-12 sm:mb-16 lg:mb-20">
+          <!-- Mobile Magazine-Cover Portrait (Zero Text Overlap on < lg) -->
+          <div class="lg:hidden hero-intro-item w-64 sm:w-72 h-64 sm:h-72 mx-auto mb-5 hero-portrait-mask flex items-end justify-center">
+            <img
+              src="assets/austin-portrait.png"
+              alt="Austin Ihueze Ugocha"
+              fetchpriority="high"
+              decoding="async"
+              onerror="this.parentElement.classList.add('hidden')"
+              class="hero-portrait-img w-full h-full object-contain object-bottom"
+            />
+          </div>
+
+          <h1 id="overview-hero-title"
+            class="font-display font-extrabold text-4xl sm:text-6xl lg:text-[66px] tracking-tight text-white leading-[1.02] mb-5">
+            <span class="hero-word">Austin</span>
+            <span class="hero-word">Ihueze</span>
+            <span class="hero-word text-zinc-400">Ugocha</span>
+          </h1>
+
+          <p class="hero-intro-item text-base sm:text-xl text-zinc-300 leading-relaxed max-w-xl mb-8">
+            Motion &amp; UGC Commercial Creator and Full-Stack Web Developer. Choose a track below to explore
+            high-definition brand commercials or responsive web applications.
+          </p>
+
+          <!-- Immediate Action Row -->
+          <div class="hero-intro-item flex flex-wrap items-center gap-3">
+            <a href="assets/Austin-Ihueze-Ugocha-CV.pdf" download="Austin-Ihueze-Ugocha-CV.pdf"
+              class="px-5 py-3 rounded-lg bg-white hover:bg-[#1E3A8A] text-[#0C0C0E] hover:text-white font-display font-extrabold text-xs sm:text-sm transition-colors inline-flex items-center gap-2.5 cursor-pointer">
+              <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                <polyline points="7 10 12 15 17 10" />
+                <line x1="12" y1="15" x2="12" y2="3" />
+              </svg>
+              <span>Download Resume</span>
+            </a>
+            <button onclick="openContactModal()"
+              class="px-5 py-3 rounded-lg bg-[#161619] hover:bg-[#1E1E22] border border-[#26262B] hover:border-white text-white font-display font-bold text-xs sm:text-sm transition-colors flex items-center gap-2 cursor-pointer">
+              <span>Start a Project</span>
+              <span class="text-[#5B8DEF]">→</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- TWO PROMINENT INTERACTIVE DUAL-TRACK ENTRY CARDS (STRICTLY FLAT) -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-8 overview-stagger">
+
+          <!-- TRACK 01 GATEWAY (PRIMARY): MOTION & UGC COMMERCIALS -->
+          <div onclick="switchView('motion')" role="button" tabindex="0"
+            onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();switchView('motion')}"
+            class="track-gateway-card track-motion p-7 sm:p-10 cursor-pointer group flex flex-col justify-between relative">
+            <div>
+              <div class="flex items-center justify-between gap-3 mb-6">
+                <span class="px-3 py-1 rounded-md bg-[#1E3A8A] font-mono text-xs font-bold text-white">
+                  TRACK 01
+                </span>
+                <span
+                  class="w-10 h-10 rounded-lg bg-[#0C0C0E] border border-[#26262B] flex items-center justify-center text-sm text-[#5B8DEF] group-hover:bg-[#1E3A8A] group-hover:text-white group-hover:border-[#1E3A8A] transition-colors">
+                  ▶
+                </span>
+              </div>
+
+              <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-white tracking-tight mb-3">
+                Motion &amp; UGC Commercials
+              </h2>
+
+              <p class="text-sm sm:text-base text-zinc-400 leading-relaxed mb-8">
+                High-definition motion graphic launch ads, creator-led UGC brand videos, and product-focused commercials
+                produced across all screen formats for Web3, fintech, and consumer brands.
+              </p>
+            </div>
+
+            <div class="pt-5 border-t border-[#26262B] flex items-center justify-between">
+              <span
+                class="inline-flex items-center gap-2.5 px-5 py-3 rounded-lg bg-white group-hover:bg-[#1E3A8A] text-[#0C0C0E] group-hover:text-white font-display font-extrabold text-sm transition-colors">
+                <span>Enter Motion &amp; UGC Studio</span>
+                <span class="group-hover:translate-x-1 transition-transform">→</span>
+              </span>
+            </div>
+          </div>
+
+          <!-- TRACK 02 GATEWAY (SECONDARY): FULL-STACK WEB DEVELOPMENT -->
+          <div onclick="switchView('fullstack')" role="button" tabindex="0"
+            onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();switchView('fullstack')}"
+            class="track-gateway-card track-fullstack p-7 sm:p-10 cursor-pointer group flex flex-col justify-between relative">
+            <div>
+              <div class="flex items-center justify-between gap-3 mb-6">
+                <span
+                  class="px-3 py-1 rounded-md bg-[#0C0C0E] border border-[#26262B] font-mono text-xs font-bold text-white">
+                  TRACK 02
+                </span>
+                <span
+                  class="w-10 h-10 rounded-lg bg-[#0C0C0E] border border-[#26262B] flex items-center justify-center font-mono text-sm text-zinc-300 group-hover:bg-white group-hover:text-[#0C0C0E] group-hover:border-white transition-colors">
+                  &lt;/&gt;
+                </span>
+              </div>
+
+              <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-white tracking-tight mb-3">
+                Full-Stack Web Development
+              </h2>
+
+              <p class="text-sm sm:text-base text-zinc-400 leading-relaxed mb-8">
+                Responsive web applications, REST APIs, and database-driven platforms built with <span
+                  class="text-white font-medium">React, Next.js, TypeScript, Python, SQL, and MongoDB</span>.
+              </p>
+            </div>
+
+            <div class="pt-5 border-t border-[#26262B] flex items-center justify-between">
+              <span
+                class="inline-flex items-center gap-2.5 px-5 py-3 rounded-lg bg-[#0C0C0E] border border-[#3A3A42] group-hover:bg-white group-hover:text-[#0C0C0E] group-hover:border-white text-white font-display font-extrabold text-sm transition-colors">
+                <span>Enter Web Dev Portfolio</span>
+                <span class="group-hover:translate-x-1 transition-transform">→</span>
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Compact Trust & Brand Roster Strip -->
+        <div class="mt-12 pt-8 border-t border-[#26262B] overview-stagger">
+          <div class="flex flex-col md:flex-row items-center justify-between gap-4 text-center md:text-left">
+            <span class="font-mono text-[11px] uppercase tracking-widest text-zinc-500">
+              CONTRIBUTIONS, INTERNSHIPS &amp; BRAND WORK
+            </span>
+            <div class="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 font-mono text-xs text-zinc-400">
+              <span class="text-white font-semibold">Drips Network</span>
+              <span class="text-zinc-600">/</span>
+              <span class="text-white font-semibold">RoarNigeria Hub</span>
+              <span class="text-zinc-600">/</span>
+              <span>Phantom</span>
+              <span class="text-zinc-600">/</span>
+              <span>OluOra</span>
+              <span class="text-zinc-600">/</span>
+              <span>Guardio</span>
+              <span class="text-zinc-600">/</span>
+              <span>Moniebook</span>
+              <span class="text-zinc-600">/</span>
+              <span>Printoor</span>
+              <span class="text-zinc-600">/</span>
+              <span>DGE Gadgets</span>
+              <span class="text-zinc-600">/</span>
+              <span>Oraimo</span>
+              <span class="text-zinc-600">/</span>
+              <span>Viva</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         VIEW 2: TRACK 02 — FULL-STACK WEB DEVELOPMENT PORTFOLIO
+         ====================================================================== -->
+    <section id="view-fullstack"
+      class="view-section hidden max-w-7xl mx-auto px-5 sm:px-8 pt-10 pb-20 sm:pt-14 sm:pb-24">
+      <!-- Top Breadcrumb & Track Switch -->
+      <div class="flex flex-wrap items-center justify-between gap-4 mb-10">
+        <button onclick="switchView('overview')"
+          class="group inline-flex items-center gap-2.5 px-4 py-2.5 rounded-lg bg-[#161619] hover:bg-[#1E3A8A] border border-[#26262B] hover:border-[#1E3A8A] font-display font-bold text-xs sm:text-sm text-white transition-all duration-200 active:scale-[0.97] cursor-pointer">
+          <span class="transition-transform duration-200 group-hover:-translate-x-1">←</span>
+          <span>Back to Overview</span>
+        </button>
+
+        <button onclick="switchView('motion')"
+          class="group inline-flex items-center gap-2.5 px-4 py-2.5 rounded-lg bg-[#161619] hover:bg-[#1E3A8A] border border-[#26262B] hover:border-[#1E3A8A] font-display font-bold text-xs sm:text-sm text-white transition-all duration-200 active:scale-[0.97] cursor-pointer">
+          <span>Switch to Motion &amp; UGC Commercials</span>
+          <span class="transition-transform duration-200 group-hover:translate-x-1">→</span>
+        </button>
+      </div>
+
+      <!-- Full-Stack Section Header -->
+      <div class="max-w-3xl mb-12">
+        <h1 class="font-display font-extrabold text-3xl sm:text-5xl tracking-tight text-white leading-[1.08] mb-4">
+          Full-Stack Web Applications
+        </h1>
+        <p class="text-base sm:text-lg text-zinc-400 leading-relaxed mb-8">
+          Responsive web applications built with <span class="text-white font-medium">React, Next.js, TypeScript,
+            Python, SQL, and MongoDB</span>.
+        </p>
+
+        <div class="flex flex-wrap items-center gap-3.5">
+          <button onclick="openFullstackContact()"
+            class="px-6 py-3.5 rounded-lg bg-[#1E3A8A] hover:bg-white text-white hover:text-[#0C0C0E] font-display font-extrabold text-sm sm:text-base transition-colors flex items-center gap-2 cursor-pointer">
+            <span>Start a Project</span>
+            <span>→</span>
+          </button>
+          <a href="assets/Austin-Ihueze-Ugocha-CV.pdf" download="Austin-Ihueze-Ugocha-CV.pdf"
+            class="px-6 py-3.5 rounded-lg bg-[#161619] hover:bg-[#1E1E22] border border-[#26262B] hover:border-white text-white font-display font-bold text-sm sm:text-base transition-colors inline-flex items-center gap-2.5 cursor-pointer">
+            <svg class="w-4 h-4 shrink-0 text-[#5B8DEF]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+              <polyline points="7 10 12 15 17 10" />
+              <line x1="12" y1="15" x2="12" y2="3" />
+            </svg>
+            <span>Download Resume</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Full-Stack Bento Grid (Populated from SITE_DATA.apps) -->
+      <div id="fullstack-grid" class="grid grid-cols-1 md:grid-cols-12 gap-6 lg:gap-8 mb-20"></div>
+
+      <!-- Technical Stack & Experience Matrix -->
+      <div class="pt-14 border-t border-[#26262B]">
+        <div class="max-w-2xl mb-10">
+          <span class="font-mono text-xs uppercase tracking-widest text-[#5B8DEF] font-bold block mb-2">
+            EXPERIENCE, EDUCATION &amp; TECHNICAL STACK
+          </span>
+          <h2 class="font-display font-extrabold text-2xl sm:text-3xl tracking-tight text-white">
+            Engineering Experience &amp; Core Stack
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8">
+          <!-- Left 7 Cols: Experience & Education -->
+          <div class="lg:col-span-7 space-y-5">
+            <div class="bento-card p-6 sm:p-7">
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                <span
+                  class="px-2.5 py-1 rounded-md bg-[#0C0C0E] border border-[#26262B] text-white font-mono text-[11px] font-bold">
+                  OPEN-SOURCE CONTRIBUTION
+                </span>
+                <span class="font-mono text-xs text-zinc-400">GITHUB PULL REQUESTS</span>
+              </div>
+              <h3 class="font-display font-bold text-xl text-white">
+                Open-Source Contributor, Drips Network
+              </h3>
+              <p class="mt-3 text-sm text-zinc-400 leading-relaxed">
+                Cloned repositories, investigated and resolved assigned issues, refactored components, and submitted
+                pull requests using <span class="text-zinc-200">React, Next.js, TypeScript, and Python</span>.
+              </p>
+            </div>
+
+            <div class="bento-card p-6 sm:p-7">
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                <span class="px-2.5 py-1 rounded-md bg-[#1E3A8A] text-white font-mono text-[11px] font-bold">
+                  SOFTWARE ENGINEERING INTERNSHIP
+                </span>
+                <span class="font-mono text-xs text-zinc-400">MAY 12 – OCTOBER 31, 2025</span>
+              </div>
+              <h3 class="font-display font-bold text-xl text-white">
+                Intern, Full-Stack Development (RoarNigeria Hub)
+              </h3>
+              <p class="mt-3 text-sm text-zinc-400 leading-relaxed">
+                Developed responsive web interfaces, backend API endpoints, and database workflows while collaborating
+                within agile engineering teams.
+              </p>
+            </div>
+
+            <div class="bento-card p-6 sm:p-7 border-l-2 border-l-[#1E3A8A]">
+              <div class="flex items-center justify-between mb-1">
+                <span class="font-mono text-xs text-[#5B8DEF] font-bold uppercase">EDUCATION</span>
+                <span class="font-mono text-xs text-zinc-400">2026</span>
+              </div>
+              <h3 class="font-display font-bold text-lg text-white">
+                B.Sc. Computer Science, University of Nigeria, Nsukka (UNN)
+              </h3>
+            </div>
+          </div>
+
+          <!-- Right 5 Cols: Technical Stack Matrix -->
+          <div class="lg:col-span-5 space-y-5">
+            <div class="bento-card p-6 sm:p-7">
+              <span class="font-mono text-xs text-[#5B8DEF] font-bold uppercase tracking-wider block mb-4">
+                LANGUAGES &amp; FRONTEND
+              </span>
+              <div class="flex flex-wrap gap-2">
+                <span
+                  class="px-3 py-1.5 rounded-md bg-[#0C0C0E] border border-[#26262B] font-mono text-xs text-zinc-200">JavaScript
+                  (ES6+)</span>
+                <span
+                  class="px-3 py-1.5 rounded-md bg-[#0C0C0E] border border-[#26262B] font-mono text-xs text-zinc-200">TypeScript</span>
+                <span
+                  class="px-3 py-1.5 rounded-md bg-[#0C0C0E] border border-[#26262B] font-mono text-xs text-zinc-200">React</span>
+                <span
+                  class="px-3 py-1.5 rounded-md bg-[#0C0C0E] border border-[#26262B] font-mono text-xs text-zinc-200">Next.js</span>
+                <span
+                  class="px-3 py-1.5 rounded-md bg-[#0C0C0E] border border-[#26262B] font-mono text-xs text-zinc-200">Tailwind
+                  CSS</span>
+                <span
+                  class="px-3 py-1.5 rounded-md bg-[#0C0C0E] border border-[#26262B] font-mono text-xs text-zinc-200">HTML5
+                  / CSS3</span>
+                <span
+                  class="px-3 py-1.5 rounded-md bg-[#0C0C0E] border border-[#26262B] font-mono text-xs text-zinc-200">Responsive
+                  UI</span>
+              </div>
+            </div>
+
+            <div class="bento-card p-6 sm:p-7">
+              <span class="font-mono text-xs text-[#5B8DEF] font-bold uppercase tracking-wider block mb-4">
+                BACKEND, DATABASES &amp; TOOLING
+              </span>
+              <div class="flex flex-wrap gap-2 mb-5">
+                <span
+                  class="px-3 py-1.5 rounded-md bg-[#0C0C0E] border border-[#26262B] font-mono text-xs text-zinc-200">Python</span>
+                <span
+                  class="px-3 py-1.5 rounded-md bg-[#0C0C0E] border border-[#26262B] font-mono text-xs text-zinc-200">REST
+                  APIs</span>
+                <span
+                  class="px-3 py-1.5 rounded-md bg-[#0C0C0E] border border-[#26262B] font-mono text-xs text-zinc-200">Authentication</span>
+                <span
+                  class="px-3 py-1.5 rounded-md bg-[#0C0C0E] border border-[#26262B] font-mono text-xs text-zinc-200">MongoDB</span>
+                <span
+                  class="px-3 py-1.5 rounded-md bg-[#0C0C0E] border border-[#26262B] font-mono text-xs text-zinc-200">SQL</span>
+                <span
+                  class="px-3 py-1.5 rounded-md bg-[#0C0C0E] border border-[#26262B] font-mono text-xs text-zinc-200">Git
+                  &amp; GitHub</span>
+                <span
+                  class="px-3 py-1.5 rounded-md bg-[#0C0C0E] border border-[#26262B] font-mono text-xs text-zinc-200">Prompt
+                  Engineering</span>
+              </div>
+
+              <a href="https://github.com/Whitezaddy" target="_blank" rel="noopener noreferrer"
+                class="w-full py-3 rounded-lg bg-white hover:bg-[#1E3A8A] text-[#0C0C0E] hover:text-white font-display font-extrabold text-xs sm:text-sm flex items-center justify-center gap-2 transition-colors">
+                <span>View GitHub Profile (@Whitezaddy)</span>
+                <span>↗</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         VIEW 3: TRACK 01 — MOTION & UGC COMMERCIALS STUDIO (PRIMARY)
+         ====================================================================== -->
+    <section id="view-motion" class="view-section hidden max-w-7xl mx-auto px-5 sm:px-8 pt-10 pb-20 sm:pt-14 sm:pb-24">
+      <!-- Top Breadcrumb & Track Switch -->
+      <div class="flex flex-wrap items-center justify-between gap-4 mb-10">
+        <button onclick="switchView('overview')"
+          class="group inline-flex items-center gap-2.5 px-4 py-2.5 rounded-lg bg-[#161619] hover:bg-[#1E3A8A] border border-[#26262B] hover:border-[#1E3A8A] font-display font-bold text-xs sm:text-sm text-white transition-all duration-200 active:scale-[0.97] cursor-pointer">
+          <span class="transition-transform duration-200 group-hover:-translate-x-1">←</span>
+          <span>Back to Overview</span>
+        </button>
+
+        <button onclick="switchView('fullstack')"
+          class="inline-flex items-center gap-2 px-3.5 py-2 rounded-lg bg-[#161619] hover:bg-white border border-[#26262B] hover:border-white font-mono text-xs text-zinc-200 hover:text-[#0C0C0E] transition-colors cursor-pointer">
+          <span>Switch to Full-Stack Engineering</span>
+          <span>→</span>
+        </button>
+      </div>
+
+      <!-- Studio Hero & Featured Showreel Stage -->
+      <div class="max-w-3xl mb-10">
+        <div
+          class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-md bg-[#161619] border border-[#26262B] mb-6">
+          <span class="inline-flex rounded-full h-2 w-2 bg-[#1E3A8A]"></span>
+          <span class="font-mono text-xs text-zinc-300 tracking-wide uppercase">
+            Available for Brand &amp; Launch Spots
+          </span>
+        </div>
+
+        <h1
+          class="font-display font-extrabold text-3xl sm:text-5xl lg:text-[56px] tracking-tight text-white leading-[1.06] mb-5">
+          High-Definition Motion &amp; UGC Commercials That Convert.
+        </h1>
+
+        <p class="text-base sm:text-lg text-zinc-400 leading-relaxed max-w-2xl mb-8">
+          Story-driven motion graphics, creator-led UGC adverts, and product launch commercials engineered around your
+          brand identity, delivered in crisp HD masters across any aspect ratio or platform format.
+        </p>
+
+        <div class="flex flex-wrap items-center gap-3.5">
+          <button onclick="openContactModal()"
+            class="px-6 py-3.5 rounded-lg bg-[#1E3A8A] hover:bg-white text-white hover:text-[#0C0C0E] font-display font-extrabold text-sm sm:text-base transition-colors flex items-center gap-2 cursor-pointer">
+            <span>Start a Project</span>
+            <span>→</span>
+          </button>
+
+          <button onclick="document.getElementById('selected-commercials').scrollIntoView({ behavior: 'smooth', block: 'start' })"
+            class="group px-6 py-3.5 rounded-lg bg-[#161619] hover:bg-[#1E1E22] border border-[#26262B] hover:border-white text-white font-display font-bold text-sm sm:text-base transition-all active:scale-[0.97] flex items-center gap-2.5 cursor-pointer">
+            <span>Browse Commercials</span>
+            <span class="text-[#5B8DEF] transition-transform duration-200 group-hover:translate-y-0.5">↓</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Wide Cinema Showreel Banner (Live Auto-Hovering Commercial Videos) -->
+      <div class="mb-16 sm:mb-20">
+        <div
+          class="showreel-stage-wrap relative w-full h-[340px] sm:h-[410px] lg:h-[450px] rounded-2xl bg-[#111114] border border-[#26262B] overflow-hidden">
+          <div class="absolute inset-0 ambient-grid opacity-45"></div>
+
+          <!-- Continuously Drifting & Auto-Hovering Real Ad Videos -->
+          <div class="absolute inset-0 flex items-center overflow-hidden">
+            <div id="showreel-stage-track" class="showreel-marquee-track px-4"></div>
+          </div>
+
+          <!-- Left & Right Edge Vignette for Seamless Entry/Exit -->
+          <div class="pointer-events-none absolute inset-y-0 left-0 w-20 sm:w-32 z-10"
+            style="background: linear-gradient(90deg, #111114 0%, transparent 100%);"></div>
+          <div class="pointer-events-none absolute inset-y-0 right-0 w-20 sm:w-32 z-10"
+            style="background: linear-gradient(270deg, #111114 0%, transparent 100%);"></div>
+        </div>
+      </div>
+
+      <!-- Filter Bar & Mixed-Aspect Bento Grid -->
+      <div id="selected-commercials" class="scroll-mt-24 flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10 pt-12 border-t border-[#26262B]">
+        <div>
+          <h2 class="font-display font-extrabold text-3xl sm:text-4xl tracking-tight text-white">
+            Selected Commercials &amp; Ads
+          </h2>
+        </div>
+
+        <!-- Category Filter Tabs -->
+        <div id="motion-filter-bar" class="flex flex-wrap items-center gap-2">
+          <button data-video-filter="all"
+            class="video-filter-btn px-4 py-2 rounded-lg text-xs sm:text-sm font-semibold border bg-white text-[#0C0C0E] border-white transition-colors cursor-pointer">
+            All Work (<span data-vcount="all">9</span>)
+          </button>
+          <button data-video-filter="web3-fintech"
+            class="video-filter-btn px-4 py-2 rounded-lg text-xs sm:text-sm font-semibold border bg-[#161619] text-zinc-300 border-[#26262B] hover:bg-[#1E1E22] hover:border-zinc-500 hover:text-white transition-colors cursor-pointer">
+            Web3 &amp; Fintech Ads (<span data-vcount="web3-fintech">3</span>)
+          </button>
+          <button data-video-filter="ugc"
+            class="video-filter-btn px-4 py-2 rounded-lg text-xs sm:text-sm font-semibold border bg-[#161619] text-zinc-300 border-[#26262B] hover:bg-[#1E1E22] hover:border-zinc-500 hover:text-white transition-colors cursor-pointer">
+            UGC Ads (<span data-vcount="ugc">3</span>)
+          </button>
+          <button data-video-filter="product-focused"
+            class="video-filter-btn px-4 py-2 rounded-lg text-xs sm:text-sm font-semibold border bg-[#161619] text-zinc-300 border-[#26262B] hover:bg-[#1E1E22] hover:border-zinc-500 hover:text-white transition-colors cursor-pointer">
+            Product-Focused Ads (<span data-vcount="product-focused">3</span>)
+          </button>
+        </div>
+      </div>
+
+      <!-- Mixed-Aspect Bento Grid (Supports 1:1, 9:16, 16:9 natively) -->
+      <div id="motion-bento-grid" class="grid grid-cols-1 md:grid-cols-12 gap-6 lg:gap-8 items-start"></div>
+    </section>
+
+    <!-- ======================================================================
+         VIEW 4: CONTACT ME PAGE (SWISS DARK EDITORIAL + NAVY BLUE)
+         ====================================================================== -->
+    <section id="view-contact" class="view-section hidden max-w-7xl mx-auto px-5 sm:px-8 pt-10 pb-20 sm:pt-14 sm:pb-24">
+      <!-- Top Breadcrumb -->
+      <div class="flex flex-wrap items-center justify-between gap-4 mb-10">
+        <button onclick="switchView('overview')"
+          class="group inline-flex items-center gap-2.5 px-4 py-2.5 rounded-lg bg-[#161619] hover:bg-[#1E3A8A] border border-[#26262B] hover:border-[#1E3A8A] font-display font-bold text-xs sm:text-sm text-white transition-all duration-200 active:scale-[0.97] cursor-pointer">
+          <span class="transition-transform duration-200 group-hover:-translate-x-1">←</span>
+          <span>Back to Overview</span>
+        </button>
+      </div>
+
+      <!-- 2-Column Contact Workspace (Matches Reference Layout in Home Page UI) -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-start">
+
+        <!-- Left 7 Cols: Send a Message Form Card -->
+        <div class="lg:col-span-7 rounded-2xl bg-[#161619] border border-[#26262B] p-7 sm:p-10">
+          <div class="flex items-start justify-between gap-4 mb-8">
+            <div>
+              <h1 class="font-display font-extrabold text-2xl sm:text-3xl tracking-tight text-white mb-2">
+                Send a Message
+              </h1>
+              <p class="text-sm sm:text-base text-zinc-400 leading-relaxed max-w-lg">
+                Have a question about Motion &amp; UGC commercials, full-stack web development, or collaboration? Reach
+                out below.
+              </p>
+            </div>
+            <div
+              class="w-10 h-10 rounded-lg bg-[#0C0C0E] border border-[#26262B] flex items-center justify-center text-zinc-400 shrink-0"
+              aria-hidden="true">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
+                stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="4" width="20" height="16" rx="2" />
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+              </svg>
+            </div>
+          </div>
+
+          <form id="contact-page-form" onsubmit="handleContactPageSubmit(event)" class="space-y-6">
+            <!-- Web3Forms Honeypot Spam Protection -->
+            <input type="checkbox" id="cp-botcheck" name="botcheck" class="hidden" style="display: none;" tabindex="-1" autocomplete="off" />
+            <!-- YOUR NAME -->
+            <div>
+              <label for="cp-name"
+                class="block font-mono text-[11px] font-semibold text-zinc-400 uppercase tracking-wider mb-2">
+                Your Name
+              </label>
+              <div class="relative">
+                <span class="pointer-events-none absolute inset-y-0 left-4 flex items-center text-zinc-500">
+                  <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" />
+                    <circle cx="12" cy="7" r="4" />
+                  </svg>
+                </span>
+                <input id="cp-name" name="name" type="text" required placeholder="Enter your full name"
+                  class="w-full pl-11 pr-4 py-3.5 rounded-xl bg-[#0C0C0E] border border-[#26262B] text-sm text-white placeholder-zinc-500 focus:outline-none focus:border-[#5B8DEF] transition-colors" />
+              </div>
+            </div>
+
+            <!-- EMAIL ADDRESS -->
+            <div>
+              <label for="cp-email"
+                class="block font-mono text-[11px] font-semibold text-zinc-400 uppercase tracking-wider mb-2">
+                Email Address
+              </label>
+              <div class="relative">
+                <span class="pointer-events-none absolute inset-y-0 left-4 flex items-center text-zinc-500">
+                  <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="2" y="4" width="20" height="16" rx="2" />
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                  </svg>
+                </span>
+                <input id="cp-email" name="email" type="email" required placeholder="name@example.com"
+                  class="w-full pl-11 pr-4 py-3.5 rounded-xl bg-[#0C0C0E] border border-[#26262B] text-sm text-white placeholder-zinc-500 focus:outline-none focus:border-[#5B8DEF] transition-colors" />
+              </div>
+            </div>
+
+            <!-- TOPIC SEGMENTED TOGGLE -->
+            <div>
+              <span class="block font-mono text-[11px] font-semibold text-zinc-400 uppercase tracking-wider mb-2">
+                Topic
+              </span>
+              <input type="hidden" id="cp-topic" name="topic" value="Motion & UGC Commercials" />
+              <div class="grid grid-cols-2 gap-1 p-1 rounded-xl bg-[#0C0C0E] border border-[#26262B]">
+                <button type="button" data-topic-val="Motion & UGC Commercials" onclick="selectContactTopic(this)"
+                  class="cp-topic-btn py-2.5 px-3 rounded-lg font-mono text-[11px] sm:text-xs font-bold uppercase tracking-wider transition-colors cursor-pointer bg-[#1E3A8A] text-white">
+                  Motion &amp; UGC
+                </button>
+                <button type="button" data-topic-val="Full-Stack Web Development"
+                  onclick="selectContactTopic(this)"
+                  class="cp-topic-btn py-2.5 px-3 rounded-lg font-mono text-[11px] sm:text-xs font-bold uppercase tracking-wider transition-colors cursor-pointer text-zinc-400 hover:text-white">
+                  Full-Stack
+                </button>
+              </div>
+            </div>
+
+            <!-- MESSAGE -->
+            <div>
+              <label for="cp-message"
+                class="block font-mono text-[11px] font-semibold text-zinc-400 uppercase tracking-wider mb-2">
+                Message
+              </label>
+              <textarea id="cp-message" name="message" rows="5" required placeholder="Write your message here..."
+                class="w-full px-4 py-3.5 rounded-xl bg-[#0C0C0E] border border-[#26262B] text-sm text-white placeholder-zinc-500 focus:outline-none focus:border-[#5B8DEF] transition-colors resize-none"></textarea>
+            </div>
+
+            <!-- Bottom Submit Bar -->
+            <div class="pt-2 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+              <div class="inline-flex items-center gap-2 font-mono text-[11px] text-zinc-400 uppercase tracking-wider">
+                <svg class="w-3.5 h-3.5 text-[#5B8DEF]" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                  stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect width="18" height="11" x="3" y="11" rx="2" ry="2" />
+                  <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+                </svg>
+                <span>Secure Direct Message</span>
+              </div>
+
+              <button type="submit" id="cp-submit-btn"
+                class="px-7 py-3.5 rounded-xl bg-white hover:bg-[#1E3A8A] text-[#0C0C0E] hover:text-white font-display font-extrabold text-sm transition-colors inline-flex items-center justify-center gap-2.5 cursor-pointer">
+                <span>Send Message</span>
+                <span>→</span>
+              </button>
+            </div>
+
+            <p id="cp-status" class="hidden font-mono text-xs text-[#5B8DEF] pt-1"></p>
+          </form>
+        </div>
+
+        <!-- Right 5 Cols: Response Telemetry + Direct Touchpoints -->
+        <div class="lg:col-span-5 space-y-6">
+
+          <!-- Top Telemetry Strip Card -->
+          <div class="rounded-2xl bg-[#161619] border border-[#26262B] p-6">
+            <div class="grid grid-cols-3 gap-4">
+              <div>
+                <div
+                  class="flex items-center gap-1.5 font-mono text-[10px] text-zinc-400 uppercase tracking-wider mb-1.5">
+                  <span class="w-1.5 h-1.5 rounded-full bg-[#5B8DEF]"></span>
+                  <span>Response</span>
+                </div>
+                <div class="font-display font-extrabold text-lg sm:text-xl text-white">&lt; 2.4 hrs</div>
+                <div class="text-[11px] text-zinc-500 mt-0.5">Median latency</div>
+              </div>
+
+              <div>
+                <div
+                  class="flex items-center gap-1.5 font-mono text-[10px] text-zinc-400 uppercase tracking-wider mb-1.5">
+                  <span class="w-1.5 h-1.5 rounded-full bg-[#1E3A8A]"></span>
+                  <span>Status</span>
+                </div>
+                <div class="font-display font-extrabold text-lg sm:text-xl text-white">Available</div>
+                <div class="text-[11px] text-zinc-500 mt-0.5">Open for work</div>
+              </div>
+
+              <div>
+                <div
+                  class="flex items-center gap-1.5 font-mono text-[10px] text-zinc-400 uppercase tracking-wider mb-1.5">
+                  <span class="w-1.5 h-1.5 rounded-full bg-white"></span>
+                  <span>Timezone</span>
+                </div>
+                <div class="font-display font-extrabold text-lg sm:text-xl text-white">WAT +1</div>
+                <div class="text-[11px] text-zinc-500 mt-0.5">Global remote</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Direct Touchpoints Card -->
+          <div class="rounded-2xl bg-[#161619] border border-[#26262B] p-6 sm:p-7">
+            <div
+              class="flex items-center justify-between font-mono text-[11px] uppercase tracking-wider text-zinc-500 mb-6">
+              <span>Direct Touchpoints</span>
+              <span>Dev Contact</span>
+            </div>
+
+            <div class="space-y-2">
+              <!-- Touchpoint 1: Email -->
+              <a href="mailto:austinihueze@gmail.com"
+                class="group flex items-center justify-between gap-4 p-3 -mx-3 rounded-xl hover:bg-[#1E1E22] transition-colors">
+                <div class="flex items-center gap-3.5 min-w-0">
+                  <div class="w-11 h-11 rounded-full bg-[#1E3A8A] flex items-center justify-center text-white shrink-0">
+                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
+                      stroke-linecap="round" stroke-linejoin="round">
+                      <rect x="2" y="4" width="20" height="16" rx="2" />
+                      <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                    </svg>
+                  </div>
+                  <div class="min-w-0">
+                    <div class="font-display font-bold text-sm text-white truncate">Email</div>
+                    <div class="text-xs text-zinc-400 mt-0.5">Primary Inquiries &amp; Bookings</div>
+                  </div>
+                </div>
+                <span class="text-zinc-500 group-hover:text-white transition-colors shrink-0">↗</span>
+              </a>
+
+              <!-- Touchpoint 2: WhatsApp -->
+              <a href="https://wa.me/2347033239309" target="_blank" rel="noopener noreferrer"
+                class="group flex items-center justify-between gap-4 p-3 -mx-3 rounded-xl hover:bg-[#1E1E22] transition-colors">
+                <div class="flex items-center gap-3.5 min-w-0">
+                  <div
+                    class="w-11 h-11 rounded-full bg-[#0C0C0E] border border-[#26262B] group-hover:border-[#5B8DEF] flex items-center justify-center text-[#5B8DEF] transition-colors shrink-0">
+                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                      <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.391c1.469.797 3.109 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.828 14.125c-.25.703-1.438 1.344-2 1.422-.516.078-1.188.109-1.922-.125-.453-.141-1.031-.328-1.766-.641-3.094-1.328-5.109-4.453-5.266-4.656-.156-.203-1.266-1.672-1.266-3.188s.797-2.266 1.078-2.578c.281-.313.609-.391.813-.391.203 0 .406.016.578.016.188 0 .438-.078.688.531.25.609.859 2.109.938 2.266.078.156.125.344.031.547-.094.203-.141.328-.281.5-.141.172-.297.375-.422.5-.141.141-.281.297-.125.578.156.281.703 1.156 1.516 1.875 1.047.922 1.922 1.219 2.203 1.359.281.141.438.125.609-.063.172-.188.703-.813.891-1.094.188-.281.375-.234.625-.141.25.094 1.609.766 1.891.906.281.141.469.203.531.313.063.109.063.656-.188 1.359z" />
+                    </svg>
+                  </div>
+                  <div class="min-w-0">
+                    <div class="font-display font-bold text-sm text-white truncate">WhatsApp</div>
+                    <div class="text-xs text-zinc-400 mt-0.5">Instant Chat &amp; Quick Bookings</div>
+                  </div>
+                </div>
+                <span class="text-zinc-500 group-hover:text-white transition-colors shrink-0">↗</span>
+              </a>
+
+              <!-- Touchpoint 3: GitHub -->
+              <a href="https://github.com/Whitezaddy" target="_blank" rel="noopener noreferrer"
+                class="group flex items-center justify-between gap-4 p-3 -mx-3 rounded-xl hover:bg-[#1E1E22] transition-colors">
+                <div class="flex items-center gap-3.5 min-w-0">
+                  <div
+                    class="w-11 h-11 rounded-full bg-[#0C0C0E] border border-[#26262B] group-hover:border-white flex items-center justify-center text-white transition-colors shrink-0 font-mono text-xs font-bold">
+                    &lt;/&gt;
+                  </div>
+                  <div class="min-w-0">
+                    <div class="font-display font-bold text-sm text-white truncate">GitHub</div>
+                    <div class="text-xs text-zinc-400 mt-0.5">Source Repositories &amp; Full-Stack Projects</div>
+                  </div>
+                </div>
+                <span class="text-zinc-500 group-hover:text-white transition-colors shrink-0">↗</span>
+              </a>
+
+              <!-- Touchpoint 4: X (Twitter) -->
+              <a
+                href="https://x.com/AustinIhueze"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="group flex items-center justify-between gap-4 p-3 -mx-3 rounded-xl hover:bg-[#1E1E22] transition-colors"
+              >
+                <div class="flex items-center gap-3.5 min-w-0">
+                  <div class="w-11 h-11 rounded-full bg-[#0C0C0E] border border-[#26262B] group-hover:border-white flex items-center justify-center text-white transition-colors shrink-0">
+                    <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                      <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+                    </svg>
+                  </div>
+                  <div class="min-w-0">
+                    <div class="font-display font-bold text-sm text-white truncate">X</div>
+                    <div class="text-xs text-zinc-400 mt-0.5">Motion Drops &amp; Updates</div>
+                  </div>
+                </div>
+                <span class="text-zinc-500 group-hover:text-white transition-colors shrink-0">↗</span>
+              </a>
+
+              <!-- Touchpoint 5: LinkedIn -->
+              <a
+                href="https://www.linkedin.com/in/austin-ihueze-b4ab84452"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="group flex items-center justify-between gap-4 p-3 -mx-3 rounded-xl hover:bg-[#1E1E22] transition-colors"
+              >
+                <div class="flex items-center gap-3.5 min-w-0">
+                  <div class="w-11 h-11 rounded-full bg-[#0C0C0E] border border-[#26262B] group-hover:border-[#5B8DEF] flex items-center justify-center text-[#5B8DEF] transition-colors shrink-0">
+                    <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                      <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+                    </svg>
+                  </div>
+                  <div class="min-w-0">
+                    <div class="font-display font-bold text-sm text-white truncate">LinkedIn</div>
+                    <div class="text-xs text-zinc-400 mt-0.5">Professional Profile &amp; Experience</div>
+                  </div>
+                </div>
+                <span class="text-zinc-500 group-hover:text-white transition-colors shrink-0">↗</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         PERSISTENT STUDIO & ENGINEERING FOOTER (FLAT SWISS EDITORIAL)
+         ====================================================================== -->
+    <footer class="max-w-7xl mx-auto px-5 sm:px-8 pt-6 pb-16">
+      <div class="rounded-2xl bg-[#161619] border border-[#26262B] p-7 sm:p-10">
+        <div id="footer-cta-block" class="flex flex-col lg:flex-row lg:items-center justify-between gap-6 pb-7 mb-6 border-b border-[#26262B]">
+          <div class="max-w-xl">
+            <span class="font-mono text-xs uppercase tracking-widest text-[#5B8DEF] font-bold block mb-2">
+              READY TO COLLABORATE?
+            </span>
+            <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-white tracking-tight mb-2">
+              Need a Full-Stack Developer or a High-Converting Commercial?
+            </h2>
+            <p class="text-zinc-400 text-sm">
+              Reach out directly for full-stack software projects, engineering roles, or custom motion &amp; UGC ad
+              campaigns.
+            </p>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-3 shrink-0">
+            <button onclick="switchView('contact')"
+              class="group px-5 py-3.5 rounded-lg bg-white hover:bg-[#1E3A8A] text-[#0C0C0E] hover:text-white font-display font-extrabold text-xs sm:text-sm transition-colors inline-flex items-center gap-2 cursor-pointer">
+              <span>Send a Message</span>
+              <span class="transition-transform duration-200 group-hover:translate-x-0.5">→</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="flex items-center justify-center sm:justify-start text-xs font-mono text-zinc-400">
+          <span>© 2026 AUSTIN IHUEZE UGOCHA</span>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <!-- ========================================================================
+       MODAL A: ADAPTIVE HD THEATER LIGHTBOX (FOR MOTION & UGC VIDEOS)
+       ======================================================================== -->
+  <div id="video-theater-modal"
+    class="fixed inset-0 z-50 hidden items-center justify-center bg-black/90 backdrop-blur-md p-3 sm:p-6">
+    <div
+      class="relative w-full max-w-5xl rounded-2xl bg-[#161619] border border-[#26262B] shadow-2xl overflow-y-auto lg:overflow-hidden flex flex-col lg:flex-row max-h-[92vh]">
+
+      <button onclick="closeVideoTheater()" aria-label="Close video player"
+        class="absolute top-3 right-3 sm:top-4 sm:right-4 z-40 w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-[#0C0C0E]/90 hover:bg-white hover:text-[#0C0C0E] border border-[#26262B] text-white flex items-center justify-center transition-colors cursor-pointer">
+        ✕
+      </button>
+
+      <!-- Left Stage: Dynamically Adapts to 1:1, 9:16, or 16:9 (Zero Control Overlap on Mobile & Desktop) -->
+      <div
+        class="lg:flex-1 bg-[#0C0C0E] flex flex-col items-center justify-center gap-3.5 px-4 pt-14 pb-4 sm:p-6 lg:p-7 shrink-0 lg:shrink relative">
+        <div class="w-full flex items-center justify-center">
+          <div id="theater-stage-box"
+            class="relative overflow-hidden rounded-xl bg-[#161619] border border-[#26262B] flex items-center justify-center">
+            <video id="theater-video-el" onclick="toggleTheaterPlay()" class="w-full h-full object-contain hidden cursor-pointer" playsinline webkit-playsinline loop></video>
+
+            <!-- Interactive Demo Fallback Stage (Active when videoUrl is empty) -->
+            <div id="theater-fallback-el"
+              class="w-full h-full flex flex-col items-center justify-center p-6 sm:p-8 text-center relative">
+              <div id="tf-glow" class="absolute inset-0 opacity-35"></div>
+              <div class="relative z-10 max-w-sm">
+                <span id="tf-badge"
+                  class="inline-block px-3 py-1 rounded-md bg-[#0C0C0E] border border-[#26262B] font-mono text-[11px] font-bold text-white mb-4">
+                  HD COMMERCIAL SPOT
+                </span>
+                <h4 id="tf-title" class="font-display font-extrabold text-2xl text-white mb-2.5">
+                  Spot Title
+                </h4>
+                <p id="tf-note" class="text-xs sm:text-sm text-zinc-300 leading-relaxed mb-5">
+                  Paste your hosted .mp4 link into SITE_DATA.videos in index.html to stream the full HD video directly in
+                  this player.
+                </p>
+                <div
+                  class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-lg bg-[#0C0C0E] border border-[#26262B] font-mono text-[11px] text-[#5B8DEF]">
+                  <span class="w-2 h-2 rounded-full bg-[#1E3A8A]"></span>
+                  <span>PLAYER READY • HD STREAM SLOT</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Docked Video Playback Controls (Always Sits Below Video — Never Overlaps Video or Clips on Mobile) -->
+        <div id="theater-controls-bar"
+          class="w-full max-w-xl px-3 py-2.5 sm:px-4 sm:py-3 rounded-xl bg-[#161619] border border-[#26262B] flex items-center gap-2 sm:gap-3 shrink-0 z-20">
+          <button id="t-play-btn" onclick="toggleTheaterPlay()"
+            class="w-8 h-8 sm:w-9 sm:h-9 rounded-lg bg-[#0C0C0E] border border-[#26262B] hover:bg-white hover:text-[#0C0C0E] text-white flex items-center justify-center text-xs font-bold transition-colors cursor-pointer shrink-0">
+            ▶
+          </button>
+          <input id="t-scrubber" type="range" min="0" max="100" value="0" class="cinema-scrubber flex-1 min-w-[60px]" />
+          <span id="t-time" class="font-mono text-[11px] sm:text-xs text-zinc-300 tabular-nums shrink-0 whitespace-nowrap">0:00</span>
+          <button id="t-mute-btn" onclick="toggleTheaterMute()"
+            class="px-2.5 py-1.5 sm:px-3 rounded-lg bg-[#0C0C0E] border border-[#26262B] hover:border-white font-mono text-[10px] sm:text-[11px] text-white transition-colors cursor-pointer shrink-0 whitespace-nowrap">
+            SOUND ON
+          </button>
+          <button onclick="toggleTheaterFullscreen()"
+            class="px-2.5 py-1.5 sm:px-3 rounded-lg bg-[#0C0C0E] border border-[#26262B] hover:border-white font-mono text-[10px] sm:text-[11px] text-white transition-colors cursor-pointer shrink-0 whitespace-nowrap">
+            FULL
+          </button>
+        </div>
+      </div>
+
+      <!-- Right Sidebar: Production Breakdown & CTA -->
+      <div
+        class="w-full lg:w-[370px] p-6 sm:p-8 border-t lg:border-t-0 lg:border-l border-[#26262B] flex flex-col justify-between overflow-y-auto bg-[#161619]">
+        <div>
+          <div class="flex items-center gap-2 mb-3">
+            <span id="tm-tag" class="px-2.5 py-1 rounded bg-[#1E3A8A] text-white font-mono text-[11px] font-bold">
+              SPEC AD
+            </span>
+            <span id="tm-category" class="font-mono text-xs text-zinc-400">
+              Web3 &amp; Fintech Ads
+            </span>
+          </div>
+
+          <h3 id="tm-title" class="font-display font-extrabold text-2xl text-white mb-2">
+            Title
+          </h3>
+          <p id="tm-summary" class="text-sm text-zinc-400 leading-relaxed mb-6">
+            Summary
+          </p>
+
+          <div class="grid grid-cols-2 gap-3 mb-6">
+            <div class="p-3 rounded-lg bg-[#0C0C0E] border border-[#26262B]">
+              <div class="font-mono text-[10px] text-zinc-500 uppercase">Format</div>
+              <div id="tm-aspect" class="font-mono text-xs font-bold text-white mt-0.5">1:1 HD</div>
+            </div>
+            <div class="p-3 rounded-lg bg-[#0C0C0E] border border-[#26262B]">
+              <div class="font-mono text-[10px] text-zinc-500 uppercase">Duration</div>
+              <div id="tm-duration" class="font-mono text-xs font-bold text-white mt-0.5">60s</div>
+            </div>
+            <div class="col-span-2 p-3 rounded-lg bg-[#0C0C0E] border border-[#26262B]">
+              <div class="font-mono text-[10px] text-zinc-500 uppercase">Tools &amp; Craft</div>
+              <div id="tm-tools" class="text-xs font-medium text-zinc-200 mt-0.5">HyperFrames • GSAP</div>
+            </div>
+            <div class="col-span-2 p-3.5 rounded-lg bg-[#0C0C0E] border border-[#26262B]">
+              <div class="flex items-center justify-between gap-2 mb-2.5">
+                <span class="font-mono text-[10px] text-zinc-400 uppercase tracking-wider">Production Process</span>
+                <span id="tm-step-metric" class="font-mono text-[10px] text-[#5B8DEF] font-bold">BRIEF → RENDER</span>
+              </div>
+              <!-- Interactive 3-Step Before/After Strip -->
+              <div id="tm-steps-tabs" class="grid grid-cols-3 gap-1.5 mb-3">
+                <button type="button" data-step-idx="0" onclick="selectTheaterStep(0)"
+                  class="tm-step-btn px-2 py-1.5 rounded-md font-mono text-[10px] font-bold transition-all cursor-pointer bg-white text-[#0C0C0E]">
+                  01 Brief
+                </button>
+                <button id="tm-step-btn-1" type="button" data-step-idx="1" onclick="selectTheaterStep(1)"
+                  class="tm-step-btn px-2 py-1.5 rounded-md font-mono text-[10px] font-bold transition-all cursor-pointer bg-[#161619] text-zinc-400 hover:text-white">
+                  02 Craft
+                </button>
+                <button type="button" data-step-idx="2" onclick="selectTheaterStep(2)"
+                  class="tm-step-btn px-2 py-1.5 rounded-md font-mono text-[10px] font-bold transition-all cursor-pointer bg-[#161619] text-zinc-400 hover:text-white">
+                  03 Render
+                </button>
+              </div>
+              <div id="tm-breakdown" class="text-xs text-zinc-300 leading-relaxed min-h-[48px]">Details</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="pt-4 border-t border-[#26262B] space-y-3">
+          <!-- Prev / Next Spot Switcher -->
+          <div id="tm-nav-row" class="flex items-center justify-between gap-2">
+            <button type="button" onclick="navigateTheater(-1)"
+              class="px-3 py-2 rounded-lg bg-[#0C0C0E] border border-[#26262B] hover:border-white font-mono text-[11px] text-zinc-300 hover:text-white transition-colors cursor-pointer">
+              ← Prev
+            </button>
+            <span id="tm-counter" class="font-mono text-[11px] text-zinc-500">1 / 9</span>
+            <button type="button" onclick="navigateTheater(1)"
+              class="px-3 py-2 rounded-lg bg-[#0C0C0E] border border-[#26262B] hover:border-white font-mono text-[11px] text-zinc-300 hover:text-white transition-colors cursor-pointer">
+              Next →
+            </button>
+          </div>
+
+          <button onclick="bookSimilarCommercial()"
+            class="w-full py-3.5 rounded-lg bg-[#1E3A8A] hover:bg-white text-white hover:text-[#0C0C0E] font-display font-extrabold text-sm transition-colors cursor-pointer">
+            Book a Similar Commercial →
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       MODAL B: ENGINEERING CASE-STUDY MODAL (FOR FULL-STACK WEB APPS)
+       ======================================================================== -->
+  <div id="app-casestudy-modal"
+    class="fixed inset-0 z-50 hidden items-center justify-center bg-black/90 backdrop-blur-md p-4 sm:p-6">
+    <div
+      class="relative w-full max-w-3xl rounded-2xl bg-[#161619] border border-[#26262B] p-6 sm:p-9 shadow-2xl max-h-[90vh] overflow-y-auto">
+      <button onclick="closeAppModal()" aria-label="Close case study"
+        class="absolute top-5 right-5 w-10 h-10 rounded-full bg-[#0C0C0E] hover:bg-white hover:text-[#0C0C0E] border border-[#26262B] text-white flex items-center justify-center transition-colors cursor-pointer">
+        ✕
+      </button>
+
+      <div class="flex flex-wrap items-center gap-2.5 pr-12 mb-3">
+        <span id="am-tag"
+          class="px-2.5 py-1 rounded bg-[#1E3A8A] text-white font-mono text-[11px] font-bold shrink-0 whitespace-nowrap">
+          FULL-STACK PROJECT
+        </span>
+        <span id="am-brand" class="font-mono text-xs text-zinc-400">
+          System Architecture
+        </span>
+      </div>
+
+      <h3 id="am-title" class="font-display font-extrabold text-2xl sm:text-3xl text-white mb-3">
+        Project Title
+      </h3>
+
+      <p id="am-summary" class="text-sm sm:text-base text-zinc-300 leading-relaxed mb-6">
+        Summary
+      </p>
+
+      <!-- Tech Stack Pills -->
+      <div class="mb-6">
+        <div class="font-mono text-[10px] text-zinc-500 uppercase tracking-wider mb-2">TECHNOLOGY STACK</div>
+        <div id="am-stack" class="flex flex-wrap gap-2"></div>
+      </div>
+
+      <!-- Architecture & Key Deliverables -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-7">
+        <div class="p-5 rounded-xl bg-[#0C0C0E] border border-[#26262B]">
+          <div class="font-mono text-[10px] text-[#5B8DEF] font-bold uppercase tracking-[0.14em] mb-2.5">SYSTEM ARCHITECTURE</div>
+          <p id="am-architecture" class="text-[13px] sm:text-sm text-zinc-300 leading-[1.65]"></p>
+        </div>
+        <div class="p-5 rounded-xl bg-[#0C0C0E] border border-[#26262B]">
+          <div class="font-mono text-[10px] text-[#5B8DEF] font-bold uppercase tracking-[0.14em] mb-2.5">KEY DELIVERABLES</div>
+          <ul id="am-highlights" class="space-y-2.5 text-[13px] sm:text-sm text-zinc-300 leading-[1.55]"></ul>
+        </div>
+      </div>
+
+      <!-- Action Links -->
+      <div id="am-actions" class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pt-5 border-t border-[#26262B]"></div>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       CENTRAL `SITE_DATA` CONFIGURATION & INTERACTIVE LOGIC
+       ======================================================================== -->
+  <script>
+    /**
+     * ========================================================================
+     * MASTER PORTFOLIO DATA (`SITE_DATA`)
+     * ========================================================================
+     * HOW TO ADD NEW WORK LATER:
+     * 1. To add a new VIDEO AD (`1:1`, `9:16`, `16:9`, or any custom ratio):
+     *    Add a new object inside `SITE_DATA.videos.items` with `category` set to:
+     *    - "web3-fintech" (Web3 & Fintech Ads)
+     *    - "ugc" (UGC Ads)
+     *    - "product-focused" (Product-Focused Ads)
+     *    Paste your hosted .mp4 link into `videoUrl: "https://..."`.
+     *
+     * 2. To add or update a FULL-STACK WEB APP:
+     *    Edit or add an object inside `SITE_DATA.apps` with `stack`, `repoUrl`,
+     *    `liveUrl`, and `statusLabel`.
+     * ========================================================================
+     */
+    const SITE_DATA = {
+      email: "austinihueze@gmail.com",
+      phone: "070-3323-9309",
+      whatsapp: "https://wa.me/2347033239309",
+      github: "https://github.com/Whitezaddy",
+      linkedin: "https://www.linkedin.com/in/austin-ihueze-b4ab84452",
+      x: "https://x.com/AustinIhueze",
+      portraitUrl: "assets/austin-portrait.png", // Transparent editorial cutout (fallback active if missing)
+      resumeUrl: "assets/Austin-Ihueze-Ugocha-CV.pdf", // Downloadable CV / Resume PDF
+      heroReelUrl: "assets/hero-reel.mp4", // Rendered 6s HyperFrames seamless ambient hero loop
+      web3formsAccessKey: "f10d0e35-5c3f-49ef-af78-2fc412e0b09b",
+      contactFormEndpoint: "https://api.web3forms.com/submit",
+
+      // TRACK 01 (PRIMARY): MOTION & UGC COMMERCIALS (SUPPORTS ANY ASPECT RATIO)
+      videos: {
+        showreel: {
+          id: "showreel",
+          brand: "Studio Showreel",
+          title: "Motion & UGC Commercials: Featured Reel",
+          tag: "FEATURED REEL",
+          category: "all",
+          categoryLabel: "Multi-Brand Showreel",
+          aspect: "16:9",
+          duration: "0:06",
+          tools: "HyperFrames • GSAP • Google Flow • CapCut",
+          summary: "A fast-paced highlight reel showcasing Web3 & fintech motion ads, creator-led UGC spots, and product launch films.",
+          breakdown: "Combines UI motion systems (Phantom, OluOra, Guardio) with commercial UGC and product storytelling (Moniebook, Printoor, DGE Charger, Oraimo, Viva).",
+          gradient: "#111114",
+          videoUrl: "assets/hero-reel.mp4"
+        },
+        items: [
+          // --- WEB3 & FINTECH ADS ---
+          {
+            id: "phantom",
+            brand: "Phantom",
+            title: "Phantom: Multi-Chain Wallet Spec Ad",
+            tag: "SPEC AD",
+            category: "web3-fintech",
+            categoryLabel: "Web3 & Fintech Ads",
+            aspect: "1:1",
+            duration: "26s",
+            tools: "HyperFrames • GSAP • Motion Direction",
+            summary: "Everyday multi-chain wallet story spotlighting portfolio tracking, instant token swaps, and built-in malicious dApp protection.",
+            breakdown: "Engineered in 1080×1080 at 30fps using Phantom's official UI palette (#AB9FF2 / #3C315B) with fast in-place UI morphs synced to narration.",
+            gradient: "#111114",
+            videoUrl: "https://pub-3fd92f16a18948858effeb9a48ad3cc2.r2.dev/Phantom%20wallet%20spec%20video.mp4"
+          },
+          {
+            id: "oluora",
+            brand: "OluOra",
+            title: "OluOra: Audience Intelligence Engine",
+            tag: "SPEC AD",
+            category: "web3-fintech",
+            categoryLabel: "Web3 & Fintech Ads",
+            aspect: "1:1",
+            duration: "35s",
+            tools: "HyperFrames • GSAP • Sound Design",
+            summary: "Warm editorial bento-grid commercial turning scattered audience signals into clear next moves with synced narration and marimba audio.",
+            breakdown: "Built around OluOra's warm cream (#FAF8F5) and deep forest green (#113C2C) identity with synced pill captions and tactile card transitions.",
+            gradient: "#111114",
+            videoUrl: "https://pub-3fd92f16a18948858effeb9a48ad3cc2.r2.dev/oluora-launch.mp4"
+          },
+          {
+            id: "guardio",
+            brand: "Guardio",
+            title: "Guardio: Real-Time Phishing Defense",
+            tag: "SPEC AD",
+            category: "web3-fintech",
+            categoryLabel: "Web3 & Fintech Ads",
+            aspect: "9:16",
+            duration: "43s",
+            tools: "HyperFrames • Motion Graphics",
+            summary: "High-tension vertical mobile spot demonstrating real-time phishing and wallet-drainer interception before page load.",
+            breakdown: "Vertical 1080×1920 composition designed for mobile social feeds with sharp alert contrast and rapid visual hooks.",
+            gradient: "#111114",
+            videoUrl: "https://pub-3fd92f16a18948858effeb9a48ad3cc2.r2.dev/Guardio-commercial3.mp4"
+          },
+
+          // --- UGC ADS ---
+          {
+            id: "moniebook-portrait",
+            brand: "Moniebook",
+            title: "Moniebook: Vertical UGC Ad (9:16)",
+            tag: "UGC AD",
+            category: "ugc",
+            categoryLabel: "UGC Ads",
+            aspect: "9:16",
+            duration: "1:07",
+            tools: "UGC Production • CapCut • Commercial Edit",
+            summary: "Creator-led vertical UGC spot tailored for Reels, TikTok, and Shorts with relatable storytelling and conversion-focused pacing.",
+            breakdown: "Produced in 9:16 vertical HD with an immediate scroll-stopping hook, natural creator delivery, and clear product callouts.",
+            gradient: "#111114",
+            videoUrl: "https://pub-3fd92f16a18948858effeb9a48ad3cc2.r2.dev/Moniebook_portrait.mp4"
+          },
+          {
+            id: "printoor",
+            brand: "Printoor",
+            title: "Printoor: Creator UGC Ad",
+            tag: "UGC AD",
+            category: "ugc",
+            categoryLabel: "UGC Ads",
+            aspect: "9:16",
+            duration: "37s",
+            tools: "UGC Production • CapCut • Kinetic Captions",
+            summary: "Direct-response vertical UGC commercial showcasing Printoor with tight rhythmic cuts and clean on-screen captions.",
+            breakdown: "Built for mobile social conversion in 9:16 HD with crisp product walkthrough beats and a direct call to action.",
+            gradient: "#111114",
+            videoUrl: "https://pub-3fd92f16a18948858effeb9a48ad3cc2.r2.dev/Printoor.mp4"
+          },
+          {
+            id: "moniebook-landscape",
+            brand: "Moniebook",
+            title: "Moniebook: Widescreen UGC Feature (16:9)",
+            tag: "UGC AD",
+            category: "ugc",
+            categoryLabel: "UGC Ads",
+            aspect: "16:9",
+            duration: "2:42",
+            tools: "UGC Production • CapCut • Commercial Edit",
+            summary: "Full widescreen creator-led UGC feature walking viewers through Moniebook's core value proposition and real-world workflow.",
+            breakdown: "Delivered in 16:9 HD for YouTube, landing pages, and brand presentations with structured storytelling and clean pacing.",
+            gradient: "#111114",
+            videoUrl: "https://pub-3fd92f16a18948858effeb9a48ad3cc2.r2.dev/Moniebook_lanscape.mp4"
+          },
+
+          // --- PRODUCT-FOCUSED ADS ---
+          {
+            id: "dge-charger",
+            brand: "DGE Gadgets",
+            title: "DGE Charger: Product-Focused Commercial",
+            tag: "CLIENT AD",
+            category: "product-focused",
+            categoryLabel: "Product-Focused Ads",
+            aspect: "9:16",
+            duration: "1:04",
+            tools: "Product Direction • CapCut • Commercial Edit",
+            summary: "Product-focused vertical commercial spotlighting the DGE Charger with close-up hardware highlights and conversion-driven pacing.",
+            breakdown: "Engineered in 1080×1920 HD with sharp product feature callouts, energetic cuts, and a direct-response CTA.",
+            gradient: "#111114",
+            videoUrl: "https://pub-3fd92f16a18948858effeb9a48ad3cc2.r2.dev/DGE_charger.mp4"
+          },
+          {
+            id: "oraimo-spacebud2",
+            brand: "Oraimo",
+            title: "Oraimo SpaceBuds 2: Product Launch Ad",
+            tag: "PRODUCT AD",
+            category: "product-focused",
+            categoryLabel: "Product-Focused Ads",
+            aspect: "1:1",
+            duration: "19s",
+            tools: "Motion Graphics • Product Direction • CapCut",
+            summary: "Punchy 1:1 square product showcase spotlighting the Oraimo SpaceBuds 2 with crisp audio-visual rhythm and bold feature focus.",
+            breakdown: "1080×1080 square master built for social feeds with fast product reveals and sleek hardware framing.",
+            gradient: "#111114",
+            videoUrl: "https://pub-3fd92f16a18948858effeb9a48ad3cc2.r2.dev/oraimo-spacebud2.mp4"
+          },
+          {
+            id: "viva",
+            brand: "Viva",
+            title: "Viva: Consumer Product Commercial",
+            tag: "PRODUCT AD",
+            category: "product-focused",
+            categoryLabel: "Product-Focused Ads",
+            aspect: "9:16",
+            duration: "42s",
+            tools: "Google Flow • CapCut • Commercial Edit",
+            summary: "Dynamic vertical product commercial crafted for Viva with crisp visual storytelling and energetic consumer-brand pacing.",
+            breakdown: "9:16 mobile commercial master combining rhythmic visual sequences with clear product value messaging.",
+            gradient: "#111114",
+            videoUrl: "https://pub-3fd92f16a18948858effeb9a48ad3cc2.r2.dev/Viva.mp4"
+          }
+        ]
+      },
+
+      // TRACK 02 (SECONDARY): FULL-STACK WEB APPLICATIONS
+      apps: [
+        {
+          id: "driving-school-system",
+          brand: "University Project",
+          title: "Web-Based Driving School Management System",
+          tag: "B.SC. PROJECT",
+          statusLabel: "Full-Stack Build",
+          stack: ["React", "Next.js", "TypeScript", "SQL", "REST APIs", "Auth"],
+          gradient: "#111114",
+          accent: "#5B8DEF",
+          repoUrl: "", // <-- PASTE GITHUB REPO LINK ONCE UPLOADED
+          liveUrl: "", // <-- PASTE LIVE VERCEL URL ONCE DEPLOYED
+          summary: "Online platform for managing driving school student enrollment, instructor lesson scheduling, progress tracking, and administrative records.",
+          architecture: "Component-based React & Next.js frontend paired with role-based authentication and a relational SQL database for scheduling and student records.",
+          highlights: [
+            "Role-based views for students, instructors & administrators",
+            "Lesson booking, attendance & progress record management",
+            "Relational SQL schema with authenticated REST API workflows"
+          ]
+        },
+        {
+          id: "medical-booking-system",
+          brand: "Industrial Training Project",
+          title: "Centralized Medical Booking System",
+          tag: "IT PROJECT",
+          statusLabel: "Full-Stack Build",
+          stack: ["React", "TypeScript", "Python", "REST APIs", "MongoDB"],
+          gradient: "#111114",
+          accent: "#5B8DEF",
+          repoUrl: "", // <-- PASTE GITHUB REPO LINK ONCE UPLOADED
+          liveUrl: "", // <-- PASTE LIVE VERCEL URL ONCE DEPLOYED
+          summary: "Platform for booking medical appointments in one place, allowing patients to browse available slots and schedule consultations seamlessly.",
+          architecture: "React & TypeScript client interface connected to a Python REST API backend with MongoDB collections for clinic schedules and patient bookings.",
+          highlights: [
+            "Centralized clinic & doctor appointment scheduling workflow",
+            "Python REST API with real-time slot availability validation",
+            "Responsive patient booking interface backed by MongoDB collections"
+          ]
+        }
+      ]
+    };
+
+    // ========================================================================
+    // VIEW SWITCHING ENGINE (`overview` | `motion` | `fullstack`)
+    // ========================================================================
+    const VALID_VIEWS = ['overview', 'motion', 'fullstack', 'contact'];
+    let currentView = 'overview';
+
+    function switchView(viewName, updateHash = true) {
+      if (!VALID_VIEWS.includes(viewName)) viewName = 'overview';
+      currentView = viewName;
+
+      // Toggle visible section
+      document.querySelectorAll('.view-section').forEach(sec => {
+        sec.classList.add('hidden');
+      });
+      const targetSection = document.getElementById(`view-${viewName}`);
+      if (targetSection) {
+        targetSection.classList.remove('hidden');
+        gsap.fromTo(targetSection, { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.45, ease: 'power2.out' });
+      }
+
+      if (updateHash) {
+        const nextHash = viewName === 'overview' ? '' : `#${viewName}`;
+        if (window.location.hash !== nextHash) {
+          history.pushState(null, '', nextHash || window.location.pathname + window.location.search);
+        }
+      }
+
+      const footerCta = document.getElementById('footer-cta-block');
+      if (footerCta) {
+        footerCta.classList.toggle('hidden', viewName === 'contact');
+      }
+
+      syncShowreelPlayback(viewName === 'motion');
+      observeScrollReveals();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function getViewFromHash() {
+      const hash = window.location.hash.replace('#', '').toLowerCase();
+      return VALID_VIEWS.includes(hash) ? hash : 'overview';
+    }
+
+    window.addEventListener('hashchange', () => {
+      switchView(getViewFromHash(), false);
+    });
+    window.addEventListener('popstate', () => {
+      switchView(getViewFromHash(), false);
+    });
+
+    // ========================================================================
+    // RENDER FULL-STACK WEB APPLICATION CARDS (TRACK 02)
+    // ========================================================================
+    function openFullstackContact() {
+      switchView('contact');
+      const fsBtn = document.querySelector('.cp-topic-btn[data-topic-val="Full-Stack Web Development"]');
+      if (fsBtn) selectContactTopic(fsBtn);
+    }
+
+    function bookSimilarApp(projectTitle) {
+      closeAppModal();
+      openFullstackContact();
+      const msgEl = document.getElementById('cp-message');
+      if (msgEl) {
+        msgEl.value = `Hi Austin, I'd like to discuss building a web application similar to "${projectTitle}". Here are my project and timeline details:\n\n`;
+      }
+      const nameEl = document.getElementById('cp-name');
+      if (nameEl) setTimeout(() => nameEl.focus(), 180);
+    }
+
+    function renderFullstackGrid() {
+      const container = document.getElementById('fullstack-grid');
+      container.innerHTML = SITE_DATA.apps.map((proj) => {
+        return `
+          <article onclick="openAppModal('${proj.id}')" class="bento-card md:col-span-6 p-6 sm:p-7 cursor-pointer group flex flex-col justify-between">
+            <div>
+              <!-- Clean Architectural Visual Header -->
+              <div class="relative w-full h-44 sm:h-48 rounded-xl overflow-hidden border border-[#26262B] mb-6 p-5 flex flex-col justify-between" style="background: ${proj.gradient};">
+                <div class="absolute inset-0 ambient-grid opacity-50"></div>
+                <div class="relative z-10 flex items-center justify-between gap-2">
+                  <span class="px-2.5 py-1 rounded-md bg-[#1E3A8A] font-mono text-[11px] font-bold text-white">
+                    ${proj.tag}
+                  </span>
+                  <span class="px-2.5 py-1 rounded-md bg-[#0C0C0E] border border-[#26262B] font-mono text-[10px] font-semibold text-zinc-300">
+                    ${proj.statusLabel}
+                  </span>
+                </div>
+
+                <div class="relative z-10">
+                  <span class="font-mono text-[11px] uppercase tracking-wider font-bold block mb-1" style="color: ${proj.accent};">
+                    ${proj.brand}
+                  </span>
+                  <div class="font-display font-extrabold text-lg sm:text-xl text-white">
+                    ${proj.title}
+                  </div>
+                </div>
+              </div>
+
+              <p class="text-sm text-zinc-400 leading-relaxed mb-5">
+                ${proj.summary}
+              </p>
+            </div>
+
+            <div>
+              <div class="flex flex-wrap gap-1.5 mb-4">
+                ${proj.stack.map(tech => `<span class="px-2.5 py-1 rounded-md bg-[#0C0C0E] border border-[#26262B] font-mono text-[11px] text-zinc-300">${tech}</span>`).join('')}
+              </div>
+              <div class="pt-3.5 border-t border-[#26262B] flex items-center justify-between font-mono text-xs text-zinc-400 group-hover:text-[#5B8DEF] transition-colors">
+                <span>View Application Details</span>
+                <span class="transition-transform duration-200 group-hover:translate-x-1">→</span>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    // ========================================================================
+    // RENDER MOTION & UGC BENTO CARDS WITH CUSTOM VISUAL THUMBNAILS (TRACK 01)
+    // ========================================================================
+    function getCustomThumbnailHTML(item) {
+      if (item.id === 'phantom') {
+        return `
+          <div class="w-full max-w-[300px] rounded-2xl bg-[#1A1A1A]/95 border border-white/10 p-5 shadow-2xl anim-float">
+            <div class="flex items-center justify-between mb-3.5">
+              <div class="flex items-center gap-2.5">
+                <div class="w-7 h-7 rounded-full bg-[#AB9FF2] flex items-center justify-center font-display font-extrabold text-xs text-[#14121F]">👻</div>
+                <div>
+                  <div class="font-display font-bold text-xs text-white">Vault Main</div>
+                  <div class="font-mono text-[10px] text-zinc-400">9xQe...7vLp</div>
+                </div>
+              </div>
+              <span class="px-2 py-0.5 rounded-full bg-emerald-500/15 text-emerald-400 font-mono text-[10px] font-bold">PROTECTED</span>
+            </div>
+            <div class="font-display font-extrabold text-2xl sm:text-3xl text-white tracking-tight">$12,480.00</div>
+            <div class="text-xs font-semibold text-emerald-400 mt-0.5 mb-3.5">+$794.20 (+6.8%)</div>
+            <div class="flex items-center justify-between px-3 py-2 rounded-xl bg-[#26262C] text-xs">
+              <span class="font-semibold text-white">Instant Swap</span>
+              <span class="font-mono text-[#AB9FF2] font-bold">SOL → USDC</span>
+            </div>
+          </div>
+        `;
+      }
+
+      if (item.id === 'oluora') {
+        return `
+          <div class="w-full max-w-[300px] rounded-2xl bg-[#FAF8F5] text-[#113C2C] p-5 shadow-2xl border border-[#C8A236]/40 anim-float" style="animation-delay: 0.6s;">
+            <div class="flex items-center justify-between border-b border-[#113C2C]/10 pb-2.5 mb-3">
+              <span class="font-display font-extrabold text-sm text-[#113C2C]">OluOra</span>
+              <span class="px-2 py-0.5 rounded-full bg-[#113C2C] text-[#FAF8F5] font-mono text-[10px]">SIGNAL ENGINE</span>
+            </div>
+            <div class="font-display font-extrabold text-lg leading-snug text-[#113C2C] mb-3">
+              Turn audience noise into clear next moves.
+            </div>
+            <div class="grid grid-cols-2 gap-2">
+              <div class="p-2 rounded-xl bg-[#113C2C]/[0.06]">
+                <div class="font-mono text-[9px] text-[#113C2C]/65">HIGH INTENT</div>
+                <div class="font-display font-extrabold text-base text-[#113C2C]">+42.8%</div>
+              </div>
+              <div class="p-2 rounded-xl bg-[#C8A236]/20">
+                <div class="font-mono text-[9px] text-[#113C2C]/75">AUDIO</div>
+                <div class="font-display font-bold text-xs text-[#113C2C] mt-0.5">Marimba + VO</div>
+              </div>
+            </div>
+          </div>
+        `;
+      }
+
+      if (item.id === 'guardio') {
+        return `
+          <div class="w-full max-w-[230px] rounded-[26px] bg-[#111625] border border-white/15 p-4 shadow-2xl relative overflow-hidden">
+            <div class="absolute inset-x-0 h-14 bg-gradient-to-b from-transparent via-blue-400/15 to-transparent anim-scan pointer-events-none"></div>
+            <div class="flex items-center justify-between mb-3">
+              <span class="font-display font-extrabold text-xs text-blue-400">GUARDIO SHIELD</span>
+              <span class="font-mono text-[9px] text-zinc-400">LIVE SCAN</span>
+            </div>
+            <div class="p-3 rounded-2xl bg-red-500/15 border border-red-500/45 mb-2.5">
+              <div class="text-red-400 font-display font-extrabold text-xs mb-1">⚠️ Phishing Blocked</div>
+              <p class="text-[11px] text-zinc-300 leading-snug">Wallet drainer intercepted before page load.</p>
+            </div>
+            <div class="px-3 py-2 rounded-xl bg-white/[0.04] flex justify-between text-[10px] font-mono">
+              <span class="text-zinc-400">STATUS</span>
+              <span class="text-emerald-400 font-bold">NEUTRALIZED</span>
+            </div>
+          </div>
+        `;
+      }
+
+      if (item.id === 'moniepoint') {
+        return `
+          <div class="w-full max-w-[295px] rounded-2xl bg-[#0D1A33]/95 border border-blue-400/30 p-5 shadow-2xl anim-float">
+            <div class="flex items-center justify-between mb-3">
+              <span class="font-display font-extrabold text-sm text-white">Moniepoint</span>
+              <span class="px-2 py-0.5 rounded-full bg-blue-500/20 text-blue-300 font-mono text-[10px] font-bold">INSTANT SETTLEMENT</span>
+            </div>
+            <div class="font-display font-extrabold text-2xl text-white mb-1">₦2,450,000.00</div>
+            <div class="text-xs text-emerald-400 font-medium mb-3.5">99.9% Uptime • Zero Delays</div>
+            <div class="px-3 py-2 rounded-xl bg-blue-500/15 border border-blue-400/25 font-mono text-[11px] text-blue-200 flex justify-between">
+              <span>POS &amp; Transfers</span>
+              <span>ACTIVE ✓</span>
+            </div>
+          </div>
+        `;
+      }
+
+      if (item.id === 'dge-gadgets') {
+        return `
+          <div class="w-full max-w-[230px] rounded-[26px] bg-[#16111F] border border-fuchsia-400/25 p-4 shadow-2xl space-y-2.5">
+            <div class="flex items-center justify-between">
+              <span class="px-2 py-0.5 rounded-full bg-rose-500 text-white font-mono text-[9px] font-bold">● UGC HOOK</span>
+              <span class="font-mono text-[10px] text-zinc-300">DGE GADGETS</span>
+            </div>
+            <div class="font-display font-extrabold text-sm text-white leading-snug">
+              "Here's why everyone is upgrading their daily tech setup..."
+            </div>
+            <div class="px-3 py-2 rounded-xl bg-white text-[#09090D] font-display font-extrabold text-xs text-center">
+              Verified Quality • Fast Delivery ⚡
+            </div>
+          </div>
+        `;
+      }
+
+      if (item.id === 'oraimo-viva') {
+        return `
+          <div class="w-full max-w-[230px] rounded-[26px] bg-[#101B16] border border-emerald-400/25 p-4 shadow-2xl space-y-2.5">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-[10px] text-emerald-300 font-bold">COMMERCIAL CUT</span>
+              <span class="font-mono text-[10px] text-zinc-400">30s</span>
+            </div>
+            <div class="font-display font-extrabold text-base text-white leading-snug">
+              Oraimo &amp; Viva Nigeria
+            </div>
+            <p class="text-[11px] text-zinc-300 leading-snug">
+              Dynamic product visuals paired with rhythmic commercial pacing.
+            </p>
+          </div>
+        `;
+      }
+
+      // Default / Product-Focused Widescreen Card
+      return `
+        <div class="w-full max-w-[340px] rounded-2xl bg-[#131622]/95 border border-indigo-400/30 p-5 shadow-2xl">
+          <div class="flex items-center justify-between mb-2.5">
+            <span class="font-mono text-[10px] text-indigo-300 font-bold">PRODUCT LAUNCH FILM</span>
+            <span class="px-2 py-0.5 rounded bg-white/10 font-mono text-[10px] text-zinc-300">16:9 HD</span>
+          </div>
+          <div class="font-display font-extrabold text-lg text-white mb-2">
+            Ship at keyboard speed.
+          </div>
+          <div class="flex items-center justify-between px-3 py-2 rounded-xl bg-indigo-500/15 border border-indigo-400/30 text-xs">
+            <span class="text-white font-medium">Release v2.4 Choreography</span>
+            <span class="font-mono text-emerald-400 font-bold">READY</span>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderMotionGrid(filter = 'all') {
+      const grid = document.getElementById('motion-bento-grid');
+      const items = filter === 'all'
+        ? SITE_DATA.videos.items
+        : SITE_DATA.videos.items.filter(v => v.category === filter);
+
+      grid.innerHTML = items.map((item) => {
+        // Mixed-aspect column spans & aspect ratios (supports 1:1, 9:16, 16:9)
+        const colSpan = item.aspect === '9:16'
+          ? 'md:col-span-4'
+          : item.aspect === '16:9'
+            ? 'md:col-span-12'
+            : 'md:col-span-6';
+
+        const aspectClass = item.aspect === '9:16'
+          ? 'aspect-[9/14]'
+          : item.aspect === '16:9'
+            ? 'aspect-[16/8]'
+            : 'aspect-square';
+
+        const previewSrc = (item.previewUrl && item.previewUrl.trim()) || (item.videoUrl && item.videoUrl.trim()) || '';
+
+        return `
+          <article onclick="openVideoTheater('${item.id}')" class="motion-card bento-card ${colSpan} p-5 sm:p-6 cursor-pointer group">
+            <div class="relative w-full ${aspectClass} rounded-2xl border border-white/10 overflow-hidden mb-5" style="background: ${item.gradient};">
+              <div class="absolute inset-0 ambient-grid opacity-45"></div>
+
+              ${previewSrc ? `
+                <!-- Real Commercial Frame + Hover-to-Play Micro-Video -->
+                <video
+                  class="card-hover-video absolute inset-0 w-full h-full object-cover z-10 pointer-events-none"
+                  src="${previewSrc}#t=0.8"
+                  muted
+                  loop
+                  playsinline
+                  preload="metadata"
+                ></video>
+              ` : `
+                <!-- Fallback Live Animated UI Preview (When No Video File Is Attached) -->
+                <div class="absolute inset-0 flex items-center justify-center p-5 sm:p-8">
+                  ${getCustomThumbnailHTML(item)}
+                </div>
+              `}
+
+              <!-- Top Badges -->
+              <div class="absolute top-4 inset-x-4 z-20 flex items-center justify-between">
+                <span class="px-2.5 py-1 rounded-lg bg-black/75 border border-white/10 font-mono text-[11px] font-semibold text-zinc-200">
+                  ${item.tag}
+                </span>
+                <span class="px-2.5 py-1 rounded-lg bg-black/75 border border-white/15 font-mono text-[11px] font-bold text-white">
+                  ${item.aspect} • ${item.duration}
+                </span>
+              </div>
+
+              <!-- Hover Watch Overlay -->
+              <div class="absolute inset-0 bg-black/35 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center z-30">
+                <div class="px-5 py-3 rounded-full bg-white text-[#0C0C0E] font-display font-extrabold text-sm flex items-center gap-2 shadow-2xl transform translate-y-2 group-hover:translate-y-0 transition-transform duration-300">
+                  <span>▶</span>
+                  <span>Watch Full HD Spot</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="flex items-start justify-between gap-4">
+              <div>
+                <div class="flex items-center gap-2 mb-1">
+                  <h3 class="font-display font-bold text-xl text-white group-hover:text-emerald-300 transition-colors">
+                    ${item.brand}
+                  </h3>
+                  <span class="text-zinc-600">•</span>
+                  <span class="font-mono text-xs text-zinc-400">${item.categoryLabel}</span>
+                </div>
+                <p class="text-sm text-zinc-400 leading-relaxed">${item.summary}</p>
+              </div>
+              <span class="w-9 h-9 rounded-full border border-white/10 flex items-center justify-center text-zinc-400 group-hover:text-white group-hover:border-white/30 transition-colors shrink-0">
+                ↗
+              </span>
+            </div>
+          </article>
+        `;
+      }).join('');
+
+      // Bind hover/focus micro-video preview playback
+      grid.querySelectorAll('.motion-card').forEach(card => {
+        const vid = card.querySelector('.card-hover-video');
+        if (!vid) return;
+        const playPreview = () => { vid.play().catch(() => { }); };
+        const stopPreview = () => { vid.pause(); vid.currentTime = 0; };
+        card.addEventListener('mouseenter', playPreview);
+        card.addEventListener('focusin', playPreview);
+        card.addEventListener('mouseleave', stopPreview);
+        card.addEventListener('focusout', stopPreview);
+      });
+
+      gsap.fromTo('.motion-card',
+        { opacity: 0, y: 18 },
+        { opacity: 1, y: 0, duration: 0.4, stagger: 0.06, ease: 'power2.out' }
+      );
+    }
+
+    function updateMotionFilterCounts() {
+      const list = SITE_DATA.videos.items;
+      document.querySelector('[data-vcount="all"]').textContent = list.length;
+      document.querySelector('[data-vcount="web3-fintech"]').textContent = list.filter(v => v.category === 'web3-fintech').length;
+      document.querySelector('[data-vcount="ugc"]').textContent = list.filter(v => v.category === 'ugc').length;
+      document.querySelector('[data-vcount="product-focused"]').textContent = list.filter(v => v.category === 'product-focused').length;
+    }
+
+    const FILTER_BTN_BASE = 'video-filter-btn px-4 py-2 rounded-lg text-xs sm:text-sm font-semibold border transition-colors cursor-pointer';
+    const FILTER_BTN_ACTIVE = `${FILTER_BTN_BASE} bg-white text-[#0C0C0E] border-white`;
+    const FILTER_BTN_INACTIVE = `${FILTER_BTN_BASE} bg-[#161619] text-zinc-300 border-[#26262B] hover:bg-[#1E1E22] hover:border-zinc-500 hover:text-white`;
+
+    document.querySelectorAll('.video-filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.video-filter-btn').forEach(b => {
+          b.className = b === btn ? FILTER_BTN_ACTIVE : FILTER_BTN_INACTIVE;
+        });
+
+        renderMotionGrid(btn.dataset.videoFilter);
+      });
+    });
+
+    // ========================================================================
+    // MODAL A: VIDEO THEATER LIGHTBOX CONTROLS
+    // ========================================================================
+    const theaterModal = document.getElementById('video-theater-modal');
+    const theaterStageBox = document.getElementById('theater-stage-box');
+    const theaterVideoEl = document.getElementById('theater-video-el');
+    const theaterFallbackEl = document.getElementById('theater-fallback-el');
+    const tPlayBtn = document.getElementById('t-play-btn');
+    const tScrubber = document.getElementById('t-scrubber');
+    const tTime = document.getElementById('t-time');
+    const tMuteBtn = document.getElementById('t-mute-btn');
+
+    let activeTheaterSteps = [];
+    let currentTheaterItem = null;
+
+    function buildDefaultSteps(item) {
+      if (item.category === 'ugc') {
+        return [
+          {
+            metric: `HOOK • ${item.brand.toUpperCase()}`,
+            detail: `Designed as a scroll-stopping ${item.aspect} UGC spot focused on relatable creator delivery, immediate product clarity, and direct buyer conversion.`
+          },
+          {
+            metric: 'EDITING & PACING',
+            detail: `Cut with ${item.tools}, pairing tight jump-cuts, natural voice pacing, and readable on-screen captions to hold attention through the CTA.`
+          },
+          {
+            metric: `FINAL • ${item.aspect} HD (${item.duration})`,
+            detail: item.breakdown
+          }
+        ];
+      }
+
+      if (item.category === 'product-focused') {
+        return [
+          {
+            metric: `POSITIONING • ${item.brand.toUpperCase()}`,
+            detail: `Built to spotlight ${item.brand}'s physical hardware and everyday value in a clean ${item.aspect} commercial frame with zero visual clutter.`
+          },
+          {
+            metric: 'VISUAL DIRECTION',
+            detail: `Crafted with ${item.tools}, combining close-up product reveals, rhythmic beat cuts, and crisp audio-visual sync.`
+          },
+          {
+            metric: `FINAL • ${item.aspect} HD (${item.duration})`,
+            detail: item.breakdown
+          }
+        ];
+      }
+
+      return [
+        {
+          metric: `CONCEPT • ${item.brand.toUpperCase()}`,
+          detail: `Engineered to translate ${item.brand}'s core product features into an intuitive ${item.aspect} launch narrative tailored for digital feeds.`
+        },
+        {
+          metric: 'MOTION CRAFT • 30FPS',
+          detail: `Choreographed with ${item.tools}, using smooth UI transitions, crisp typographic hierarchy, and deliberate holds for instant legibility.`
+        },
+        {
+          metric: `FINAL • ${item.aspect} HD (${item.duration})`,
+          detail: item.breakdown
+        }
+      ];
+    }
+
+    function selectTheaterStep(idx) {
+      const step = activeTheaterSteps[idx];
+      if (!step) return;
+      document.getElementById('tm-step-metric').textContent = step.metric;
+      const breakdownEl = document.getElementById('tm-breakdown');
+      breakdownEl.textContent = step.detail;
+
+      document.querySelectorAll('.tm-step-btn').forEach((btn, i) => {
+        if (i === idx) {
+          btn.classList.add('bg-white', 'text-[#0C0C0E]');
+          btn.classList.remove('bg-[#161619]', 'text-zinc-400', 'hover:text-white');
+        } else {
+          btn.classList.remove('bg-white', 'text-[#0C0C0E]');
+          btn.classList.add('bg-[#161619]', 'text-zinc-400', 'hover:text-white');
+        }
+      });
+
+      if (typeof gsap !== 'undefined') {
+        gsap.fromTo(breakdownEl, { opacity: 0, y: 5 }, { opacity: 1, y: 0, duration: 0.24, ease: 'power2.out' });
+      }
+    }
+
+    function getCategoryPlaylist(item) {
+      if (!item || !item.category || item.category === 'all') return SITE_DATA.videos.items;
+      return SITE_DATA.videos.items.filter(v => v.category === item.category);
+    }
+
+    function navigateTheater(delta) {
+      const items = getCategoryPlaylist(currentTheaterItem);
+      if (!items.length) return;
+      const curIdx = currentTheaterItem ? items.findIndex(v => v.id === currentTheaterItem.id) : -1;
+      const nextIdx = curIdx === -1 ? 0 : (curIdx + delta + items.length) % items.length;
+      openVideoTheater(items[nextIdx].id);
+    }
+
+    function bookSimilarCommercial() {
+      const spotTitle = currentTheaterItem ? currentTheaterItem.title : 'your featured commercials';
+      closeVideoTheater();
+      switchView('contact');
+
+      const firstTopicBtn = document.querySelector('.cp-topic-btn[data-topic-val="Motion & UGC Commercials"]');
+      if (firstTopicBtn) selectContactTopic(firstTopicBtn);
+
+      const msgEl = document.getElementById('cp-message');
+      if (msgEl) {
+        msgEl.value = `Hi Austin, I'd like to book a commercial similar to "${spotTitle}". Here are my brand and timeline details:\n\n`;
+      }
+      const nameEl = document.getElementById('cp-name');
+      if (nameEl) setTimeout(() => nameEl.focus(), 180);
+    }
+
+    // ========================================================================
+    // RENDER LIVE AUTO-HOVERING SHOWREEL STAGE (USES REAL VIDEO ADS)
+    // ========================================================================
+    function renderShowreelStage() {
+      const track = document.getElementById('showreel-stage-track');
+      if (!track) return;
+      const items = SITE_DATA.videos.items.filter(v => v.videoUrl && v.videoUrl.trim() !== '');
+      if (!items.length) return;
+
+      const buildCard = (item, idx) => {
+        const sizeClass = item.aspect === '9:16'
+          ? 'w-[140px] sm:w-[165px] h-[235px] sm:h-[275px]'
+          : item.aspect === '16:9'
+            ? 'w-[260px] sm:w-[320px] h-[160px] sm:h-[195px]'
+            : 'w-[195px] sm:w-[230px] h-[195px] sm:h-[230px]';
+
+        const tilt = idx % 2 === 0 ? '-2.5deg' : '2.5deg';
+        const bobDur = (4.8 + (idx % 4) * 0.85).toFixed(2) + 's';
+        const bobDelay = (-1.1 * idx).toFixed(2) + 's';
+
+        return `
+          <div
+            onclick="event.stopPropagation(); openVideoTheater('${item.id}')"
+            style="--tilt: ${tilt}; --bob-dur: ${bobDur}; --bob-delay: ${bobDelay};"
+            class="showreel-float-card relative ${sizeClass} rounded-xl overflow-hidden bg-[#161619] border border-[#26262B] hover:border-white transition-colors shrink-0 cursor-pointer shadow-2xl shadow-black/70"
+          >
+            <video
+              class="showreel-stage-video w-full h-full object-cover pointer-events-none"
+              src="${item.videoUrl}#t=1"
+              muted
+              loop
+              playsinline
+              preload="metadata"
+            ></video>
+            <div class="absolute inset-x-0 bottom-0 px-2.5 py-1.5 bg-[#0C0C0E]/85 border-t border-[#26262B] flex items-center justify-between gap-2">
+              <span class="font-mono text-[10px] font-bold text-white truncate">${item.brand.toUpperCase()}</span>
+              <span class="font-mono text-[9px] text-zinc-400 shrink-0">${item.aspect}</span>
+            </div>
+          </div>
+        `;
+      };
+
+      // Duplicate track once for seamless infinite horizontal loop
+      const singleSet = items.map(buildCard).join('');
+      track.innerHTML = singleSet + singleSet;
+    }
+
+    function syncShowreelPlayback(shouldPlay) {
+      document.querySelectorAll('.showreel-stage-video').forEach(vid => {
+        if (shouldPlay) {
+          vid.play().catch(() => {});
+        } else {
+          vid.pause();
+        }
+      });
+    }
+
+    function openVideoTheater(videoId) {
+      const isShowreelLaunch = videoId === 'showreel';
+      const item = isShowreelLaunch
+        ? (SITE_DATA.videos.items[0] || SITE_DATA.videos.showreel)
+        : SITE_DATA.videos.items.find(v => v.id === videoId);
+      if (!item) return;
+
+      // Auto-advance through all commercial spots when launched as Showreel
+      theaterVideoEl.loop = !isShowreelLaunch;
+      theaterVideoEl.onended = isShowreelLaunch ? () => navigateTheater(1) : null;
+
+      currentTheaterItem = item;
+      document.getElementById('tm-tag').textContent = item.tag;
+      document.getElementById('tm-category').textContent = item.categoryLabel;
+      document.getElementById('tm-title').textContent = item.title;
+      document.getElementById('tm-summary').textContent = item.summary;
+      document.getElementById('tm-aspect').textContent = `${item.aspect} HD`;
+      document.getElementById('tm-duration').textContent = item.duration;
+      document.getElementById('tm-tools').textContent = item.tools;
+
+      // Dynamic 2nd tab label matched to ad category
+      const stepBtn1 = document.getElementById('tm-step-btn-1');
+      if (stepBtn1) {
+        stepBtn1.textContent = item.category === 'ugc'
+          ? '02 Pacing'
+          : item.category === 'product-focused'
+            ? '02 Direction'
+            : '02 Motion';
+      }
+
+      // Update Prev / Next counter scoped to the current ad category
+      const navRow = document.getElementById('tm-nav-row');
+      const counterEl = document.getElementById('tm-counter');
+      const categoryItems = getCategoryPlaylist(item);
+      const idx = categoryItems.findIndex(v => v.id === item.id);
+      if (navRow && counterEl) {
+        if (idx === -1 || categoryItems.length <= 1) {
+          navRow.classList.add('hidden');
+        } else {
+          navRow.classList.remove('hidden');
+          counterEl.textContent = `${idx + 1} / ${categoryItems.length}`;
+        }
+      }
+
+      activeTheaterSteps = Array.isArray(item.steps) && item.steps.length === 3
+        ? item.steps
+        : buildDefaultSteps(item);
+      selectTheaterStep(0);
+
+      // Adapt stage aspect ratio (1:1, 9:16, or 16:9) with strict height caps so controls never overlap on mobile
+      theaterStageBox.style.width = '';
+      theaterStageBox.style.height = '';
+      theaterStageBox.style.maxWidth = '100%';
+      theaterStageBox.style.maxHeight = '';
+      if (item.aspect === '9:16') {
+        theaterStageBox.style.height = 'min(52vh, 480px)';
+        theaterStageBox.style.width = 'auto';
+        theaterStageBox.style.aspectRatio = '9 / 16';
+      } else if (item.aspect === '16:9') {
+        theaterStageBox.style.width = 'min(100%, 560px)';
+        theaterStageBox.style.height = 'auto';
+        theaterStageBox.style.aspectRatio = '16 / 9';
+      } else {
+        theaterStageBox.style.width = 'min(100%, 420px)';
+        theaterStageBox.style.height = 'auto';
+        theaterStageBox.style.maxHeight = 'min(52vh, 420px)';
+        theaterStageBox.style.aspectRatio = '1 / 1';
+      }
+
+      if (item.videoUrl && item.videoUrl.trim() !== '') {
+        theaterFallbackEl.classList.add('hidden');
+        theaterVideoEl.classList.remove('hidden');
+        theaterVideoEl.src = item.videoUrl;
+        theaterVideoEl.muted = false;
+        theaterVideoEl.play().then(() => {
+          tPlayBtn.textContent = '❚❚';
+        }).catch(() => {
+          tPlayBtn.textContent = '▶';
+        });
+      } else {
+        theaterVideoEl.pause();
+        theaterVideoEl.removeAttribute('src');
+        theaterVideoEl.classList.add('hidden');
+        theaterFallbackEl.classList.remove('hidden');
+        document.getElementById('tf-glow').style.background = item.gradient;
+        document.getElementById('tf-badge').textContent = `${item.brand.toUpperCase()} • ${item.aspect} HD`;
+        document.getElementById('tf-title').textContent = item.title;
+        tPlayBtn.textContent = '▶';
+        tScrubber.value = 0;
+        tTime.textContent = '0:00';
+      }
+
+      if (theaterModal.classList.contains('hidden')) {
+        animateModalOpen(theaterModal);
+      }
+    }
+
+    function closeVideoTheater() {
+      theaterVideoEl.pause();
+      animateModalClose(theaterModal);
+    }
+
+    function toggleTheaterPlay() {
+      if (theaterVideoEl.classList.contains('hidden')) return;
+      if (theaterVideoEl.paused) {
+        theaterVideoEl.play();
+        tPlayBtn.textContent = '❚❚';
+      } else {
+        theaterVideoEl.pause();
+        tPlayBtn.textContent = '▶';
+      }
+    }
+
+    function toggleTheaterMute() {
+      theaterVideoEl.muted = !theaterVideoEl.muted;
+      tMuteBtn.textContent = theaterVideoEl.muted ? 'MUTED' : 'SOUND ON';
+    }
+
+    function toggleTheaterFullscreen() {
+      const target = !theaterVideoEl.classList.contains('hidden') ? theaterVideoEl : theaterStageBox;
+      if (document.fullscreenElement || document.webkitFullscreenElement) {
+        (document.exitFullscreen || document.webkitExitFullscreen).call(document);
+        return;
+      }
+      if (target.requestFullscreen) {
+        target.requestFullscreen().catch(() => {});
+      } else if (target.webkitEnterFullscreen) {
+        // Native iOS Safari video fullscreen
+        target.webkitEnterFullscreen();
+      } else if (target.webkitRequestFullscreen) {
+        target.webkitRequestFullscreen();
+      }
+    }
+
+    theaterVideoEl.addEventListener('timeupdate', () => {
+      if (!theaterVideoEl.duration) return;
+      tScrubber.value = (theaterVideoEl.currentTime / theaterVideoEl.duration) * 100;
+      const mins = Math.floor(theaterVideoEl.currentTime / 60);
+      const secs = Math.floor(theaterVideoEl.currentTime % 60);
+      tTime.textContent = `${mins}:${String(secs).padStart(2, '0')}`;
+    });
+
+    tScrubber.addEventListener('input', (e) => {
+      if (!theaterVideoEl.duration) return;
+      theaterVideoEl.currentTime = (parseFloat(e.target.value) / 100) * theaterVideoEl.duration;
+    });
+
+    // ========================================================================
+    // MODAL B: ENGINEERING CASE-STUDY MODAL CONTROLS
+    // ========================================================================
+    const appModal = document.getElementById('app-casestudy-modal');
+
+    function openAppModal(appId) {
+      const proj = SITE_DATA.apps.find(p => p.id === appId);
+      if (!proj) return;
+
+      document.getElementById('am-tag').textContent = proj.tag;
+      document.getElementById('am-brand').textContent = `${proj.brand} • ${proj.statusLabel}`;
+      document.getElementById('am-title').textContent = proj.title;
+      document.getElementById('am-summary').textContent = proj.summary;
+      document.getElementById('am-architecture').textContent = proj.architecture;
+
+      document.getElementById('am-stack').innerHTML = proj.stack
+        .map(tech => `<span class="px-3 py-1 rounded-md bg-[#0C0C0E] border border-[#26262B] font-mono text-xs text-zinc-200">${tech}</span>`)
+        .join('');
+
+      document.getElementById('am-highlights').innerHTML = proj.highlights
+        .map(h => `<li class="flex items-start gap-2.5"><span class="mt-[7px] w-1.5 h-1.5 rounded-full bg-[#5B8DEF] shrink-0"></span><span>${h}</span></li>`)
+        .join('');
+
+      const actionsHTML = [];
+      if (proj.liveUrl && proj.liveUrl.trim() !== '' && proj.liveUrl !== '#') {
+        actionsHTML.push(`
+          <a href="${proj.liveUrl}" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto text-center px-5 py-3 rounded-lg bg-white text-[#0C0C0E] hover:bg-zinc-200 font-display font-extrabold text-xs sm:text-sm transition-colors">
+            Launch Live App ↗
+          </a>
+        `);
+      }
+      if (proj.repoUrl && proj.repoUrl.trim() !== '' && proj.repoUrl !== '#') {
+        actionsHTML.push(`
+          <a href="${proj.repoUrl}" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto text-center px-5 py-3 rounded-lg bg-[#0C0C0E] border border-[#26262B] hover:border-white text-white font-display font-bold text-xs sm:text-sm transition-colors">
+            View on GitHub ↗
+          </a>
+        `);
+      } else {
+        actionsHTML.push(`
+          <span class="inline-flex items-center gap-2 font-mono text-[11px] text-zinc-400">
+            <span class="w-1.5 h-1.5 rounded-full bg-[#5B8DEF] shrink-0"></span>
+            <span>Source syncing to github.com/Whitezaddy</span>
+          </span>
+        `);
+      }
+      actionsHTML.push(`
+        <button onclick="bookSimilarApp('${proj.title.replace(/'/g, "\\'")}')" class="w-full sm:w-auto px-5 py-3 rounded-lg bg-[#1E3A8A] hover:bg-white text-white hover:text-[#0C0C0E] font-display font-extrabold text-xs sm:text-sm transition-colors cursor-pointer">
+          Build Something Similar →
+        </button>
+      `);
+      document.getElementById('am-actions').innerHTML = actionsHTML.join('');
+
+      animateModalOpen(appModal);
+    }
+
+    function closeAppModal() {
+      animateModalClose(appModal);
+    }
+
+    // Smooth Modal Open / Close Scale-Fade Helpers
+    function animateModalOpen(modalEl) {
+      if (!modalEl) return;
+      modalEl.classList.remove('hidden');
+      modalEl.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+      const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (prefersReduced || typeof gsap === 'undefined') return;
+      const panel = modalEl.firstElementChild;
+      gsap.fromTo(modalEl, { opacity: 0 }, { opacity: 1, duration: 0.22, ease: 'power2.out' });
+      if (panel) {
+        gsap.fromTo(panel, { opacity: 0, scale: 0.96, y: 14 }, { opacity: 1, scale: 1, y: 0, duration: 0.34, ease: 'expo.out' });
+      }
+    }
+
+    function animateModalClose(modalEl) {
+      if (!modalEl || modalEl.classList.contains('hidden')) return;
+      const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const finalize = () => {
+        modalEl.classList.add('hidden');
+        modalEl.classList.remove('flex');
+        document.body.style.overflow = '';
+      };
+      if (prefersReduced || typeof gsap === 'undefined') {
+        finalize();
+        return;
+      }
+      const panel = modalEl.firstElementChild;
+      if (panel) {
+        gsap.to(panel, { opacity: 0, scale: 0.97, y: 8, duration: 0.16, ease: 'power2.in' });
+      }
+      gsap.to(modalEl, { opacity: 0, duration: 0.18, ease: 'power2.in', onComplete: finalize });
+    }
+
+    // Lightweight Scroll-Triggered Card & Section Reveals
+    let revealObserver = null;
+    function observeScrollReveals() {
+      const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (prefersReduced || typeof IntersectionObserver === 'undefined' || typeof gsap === 'undefined') return;
+
+      if (!revealObserver) {
+        revealObserver = new IntersectionObserver((entries) => {
+          const visible = entries.filter(e => e.isIntersecting).map(e => e.target);
+          if (!visible.length) return;
+          visible.forEach(el => {
+            el.dataset.revealed = '1';
+            revealObserver.unobserve(el);
+          });
+          gsap.fromTo(
+            visible,
+            { opacity: 0, y: 20 },
+            { opacity: 1, y: 0, duration: 0.55, stagger: 0.06, ease: 'power3.out', clearProps: 'transform,opacity' }
+          );
+        }, { threshold: 0.08, rootMargin: '0px 0px -30px 0px' });
+      }
+
+      document.querySelectorAll('.bento-card, footer > div').forEach(el => {
+        if (el.dataset.revealed === '1') return;
+        const rect = el.getBoundingClientRect();
+        // Only defer elements below the current fold or inside hidden views
+        if (rect.top > window.innerHeight * 0.92 || rect.height === 0) {
+          gsap.set(el, { opacity: 0, y: 20 });
+          revealObserver.observe(el);
+        }
+      });
+    }
+
+    // ========================================================================
+    // CONTACT PAGE & CLIPBOARD HELPERS
+    // ========================================================================
+    function openContactModal() {
+      switchView('contact');
+    }
+
+    function selectContactTopic(btnEl) {
+      const val = btnEl.dataset.topicVal || 'Motion & UGC Commercials';
+      const hiddenInput = document.getElementById('cp-topic');
+      if (hiddenInput) hiddenInput.value = val;
+
+      document.querySelectorAll('.cp-topic-btn').forEach(btn => {
+        if (btn === btnEl) {
+          btn.classList.add('bg-[#1E3A8A]', 'text-white');
+          btn.classList.remove('text-zinc-400', 'hover:text-white');
+        } else {
+          btn.classList.remove('bg-[#1E3A8A]', 'text-white');
+          btn.classList.add('text-zinc-400', 'hover:text-white');
+        }
+      });
+    }
+
+    async function handleContactPageSubmit(e) {
+      e.preventDefault();
+      const form = e.target;
+      const btn = document.getElementById('cp-submit-btn');
+      const statusEl = document.getElementById('cp-status');
+      const name = document.getElementById('cp-name')?.value.trim() || '';
+      const email = document.getElementById('cp-email')?.value.trim() || '';
+      const topic = document.getElementById('cp-topic')?.value || 'Motion & UGC Commercials';
+      const message = document.getElementById('cp-message')?.value.trim() || '';
+      const botcheck = document.getElementById('cp-botcheck')?.checked || false;
+
+      if (botcheck) return;
+
+      const endpoint = (SITE_DATA.contactFormEndpoint || '').trim();
+      const accessKey = (SITE_DATA.web3formsAccessKey || '').trim();
+
+      const setStatus = (text, isError = false) => {
+        if (!statusEl) return;
+        statusEl.textContent = text;
+        statusEl.classList.remove('hidden', 'text-[#5B8DEF]', 'text-rose-400');
+        statusEl.classList.add(isError ? 'text-rose-400' : 'text-[#5B8DEF]');
+      };
+
+      if (endpoint) {
+        btn.disabled = true;
+        btn.innerHTML = '<span>Sending...</span>';
+        try {
+          const payload = accessKey
+            ? {
+                access_key: accessKey,
+                subject: `[Portfolio Inquiry: ${topic}] from ${name}`,
+                from_name: 'Austin Ihueze Portfolio',
+                name,
+                email,
+                topic,
+                message,
+                botcheck: false
+              }
+            : { name, email, topic, message };
+
+          const res = await fetch(endpoint, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+            body: JSON.stringify(payload)
+          });
+          const data = await res.json().catch(() => ({}));
+          if (!res.ok || (accessKey && !data.success)) {
+            throw new Error(data.message || 'Submission failed');
+          }
+          btn.innerHTML = '<span>Message Sent ✓</span>';
+          setStatus('Delivered directly to Austin’s inbox. Expect a reply soon.');
+          setTimeout(() => {
+            form.reset();
+            btn.disabled = false;
+            btn.innerHTML = '<span>Send Message</span><span>→</span>';
+          }, 2400);
+        } catch (err) {
+          btn.disabled = false;
+          btn.innerHTML = '<span>Send Message</span><span>→</span>';
+          setStatus('Could not send message right now. Please use Email or WhatsApp on the right.', true);
+        }
+        return;
+      }
+
+      const subject = encodeURIComponent(`[Portfolio Inquiry: ${topic}] from ${name}`);
+      const body = encodeURIComponent(`Name: ${name}\nReply Email: ${email}\nTopic: ${topic}\n\nMessage:\n${message}`);
+      window.location.href = `mailto:${SITE_DATA.email}?subject=${subject}&body=${body}`;
+      btn.innerHTML = '<span>Opening Email Draft ✓</span>';
+      setStatus(`Draft addressed to ${SITE_DATA.email}.`);
+      setTimeout(() => {
+        form.reset();
+        btn.innerHTML = '<span>Send Message</span><span>→</span>';
+      }, 2200);
+    }
+
+    function copyStudioEmail(btnEl) {
+      const temp = document.createElement('input');
+      temp.value = SITE_DATA.email;
+      document.body.appendChild(temp);
+      temp.select();
+      document.execCommand('copy');
+      document.body.removeChild(temp);
+
+      const orig = btnEl.innerHTML;
+      btnEl.textContent = 'Copied: austinihueze@gmail.com ✓';
+      setTimeout(() => {
+        btnEl.innerHTML = orig;
+      }, 1800);
+    }
+
+    // Keyboard shortcuts for open modals (Escape closes, ArrowLeft/Right cycles commercials)
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        if (!theaterModal.classList.contains('hidden')) closeVideoTheater();
+        if (!appModal.classList.contains('hidden')) closeAppModal();
+      } else if (!theaterModal.classList.contains('hidden') && document.activeElement !== tScrubber) {
+        if (e.key === 'ArrowRight') navigateTheater(1);
+        if (e.key === 'ArrowLeft') navigateTheater(-1);
+      }
+    });
+
+    // ========================================================================
+    // OVERVIEW CINEMATIC PORTRAIT & AMBIENT MOTION-GRAPHICS CONTROLLER
+    // ========================================================================
+    function initOverviewHeroMotion() {
+      const overviewSection = document.getElementById('view-overview');
+      const portraitImg = document.getElementById('hero-portrait-img');
+      const portraitFallback = document.getElementById('hero-portrait-fallback');
+      const portraitBreath = document.getElementById('hero-portrait-breath');
+      const portraitParallax = document.getElementById('hero-portrait-parallax');
+      const heroReelVideo = document.getElementById('hero-reel-video');
+      const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      // 1. Hydrate Portrait with Clean Fallback if Missing
+      if (portraitImg && portraitFallback) {
+        const activateFallback = () => {
+          portraitImg.classList.add('hidden');
+          portraitFallback.classList.remove('hidden');
+          portraitFallback.classList.add('flex');
+        };
+        portraitImg.addEventListener('error', activateFallback);
+        if (SITE_DATA.portraitUrl && SITE_DATA.portraitUrl.trim() !== '') {
+          portraitImg.src = SITE_DATA.portraitUrl;
+        } else {
+          activateFallback();
+        }
+        if (portraitImg.complete && portraitImg.naturalWidth === 0) {
+          activateFallback();
+        }
+      }
+
+      // 2. Hydrate Optional Muted Background Showreel Video Slot (Responsive Mobile & Desktop)
+      if (heroReelVideo && SITE_DATA.heroReelUrl && SITE_DATA.heroReelUrl.trim() !== '') {
+        heroReelVideo.src = SITE_DATA.heroReelUrl.trim();
+        heroReelVideo.muted = true;
+        heroReelVideo.defaultMuted = true;
+        heroReelVideo.playsInline = true;
+        heroReelVideo.classList.remove('hidden');
+        const tryPlayHero = () => {
+          heroReelVideo.play().catch(() => {
+            // Retry once on first user touch/click for strict mobile battery-saver browsers
+            const unlock = () => {
+              heroReelVideo.play().catch(() => {});
+              window.removeEventListener('touchstart', unlock);
+              window.removeEventListener('pointerdown', unlock);
+            };
+            window.addEventListener('touchstart', unlock, { passive: true, once: true });
+            window.addEventListener('pointerdown', unlock, { passive: true, once: true });
+          });
+        };
+        tryPlayHero();
+      }
+
+      if (prefersReducedMotion || typeof gsap === 'undefined') return;
+
+      // 3. HyperFrames-Style Entrance Choreography (Overlapping Beats, Long-Tail Ease-Out)
+      const introTl = gsap.timeline({ defaults: { overwrite: 'auto' } });
+
+      if (portraitParallax) {
+        introTl.fromTo(
+          portraitParallax,
+          { opacity: 0, y: 20 },
+          { opacity: 1, y: 0, duration: 0.95, ease: 'expo.out' },
+          0.06
+        );
+      }
+
+      // HyperFrames title craft: per-word blur-in (6px -> 0), then dead still once landed
+      introTl.fromTo(
+        '#overview-hero-title .hero-word',
+        { opacity: 0, filter: 'blur(7px)', y: 10 },
+        { opacity: 1, filter: 'blur(0px)', y: 0, duration: 0.65, stagger: 0.08, ease: 'expo.out' },
+        0.16
+      );
+
+      introTl.fromTo(
+        '.hero-intro-item',
+        { opacity: 0, y: 18 },
+        { opacity: 1, y: 0, duration: 0.72, stagger: 0.08, ease: 'power4.out' },
+        0.24
+      );
+
+      introTl.fromTo(
+        '.overview-stagger',
+        { opacity: 0, y: 24 },
+        { opacity: 1, y: 0, duration: 0.8, stagger: 0.12, ease: 'power4.out' },
+        0.38
+      );
+
+      // 4. Subtle Ambient Portrait Breathing Scale (1.0 -> 1.02)
+      if (portraitBreath) {
+        gsap.to(portraitBreath, {
+          scale: 1.02,
+          duration: 6,
+          ease: 'sine.inOut',
+          repeat: -1,
+          yoyo: true
+        });
+      }
+
+      // Gentle ambient drift on low-opacity floating motion frames
+      gsap.utils.toArray('.hero-motion-frame').forEach((frame, i) => {
+        gsap.to(frame, {
+          y: i % 2 === 0 ? -12 : 12,
+          x: i % 2 === 0 ? 8 : -8,
+          duration: 6 + i * 1.4,
+          ease: 'sine.inOut',
+          repeat: -1,
+          yoyo: true
+        });
+      });
+
+      // 5. Crisp 2D Mouse-Reactive Parallax (Desktop Pointer Devices Only — No 3D Subpixel Blur)
+      const supportsHoverPointer = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+      if (overviewSection && portraitParallax && supportsHoverPointer) {
+        const px = gsap.quickTo(portraitParallax, 'x', { duration: 0.85, ease: 'power3.out' });
+        const py = gsap.quickTo(portraitParallax, 'y', { duration: 0.85, ease: 'power3.out' });
+
+        const deepFrames = document.querySelectorAll('.hero-parallax-deep');
+        const midFrames = document.querySelectorAll('.hero-parallax-mid');
+        const deepX = deepFrames.length ? gsap.quickTo(deepFrames, 'x', { duration: 1.1, ease: 'power3.out' }) : null;
+        const deepY = deepFrames.length ? gsap.quickTo(deepFrames, 'y', { duration: 1.1, ease: 'power3.out' }) : null;
+        const midX = midFrames.length ? gsap.quickTo(midFrames, 'x', { duration: 0.95, ease: 'power3.out' }) : null;
+        const midY = midFrames.length ? gsap.quickTo(midFrames, 'y', { duration: 0.95, ease: 'power3.out' }) : null;
+
+        overviewSection.addEventListener('pointermove', (e) => {
+          const rect = overviewSection.getBoundingClientRect();
+          const normX = ((e.clientX - rect.left) / rect.width - 0.5) * 2;
+          const normY = ((e.clientY - rect.top) / rect.height - 0.5) * 2;
+
+          px(normX * -12);
+          py(normY * -7);
+
+          if (deepX && deepY) {
+            deepX(normX * 18);
+            deepY(normY * 12);
+          }
+          if (midX && midY) {
+            midX(normX * -10);
+            midY(normY * -7);
+          }
+        });
+
+        overviewSection.addEventListener('pointerleave', () => {
+          px(0);
+          py(0);
+          if (deepX && deepY) { deepX(0); deepY(0); }
+          if (midX && midY) { midX(0); midY(0); }
+        });
+      }
+    }
+
+    // ========================================================================
+    // INITIALIZE APPLICATION ON LOAD
+    // ========================================================================
+    window.addEventListener('DOMContentLoaded', () => {
+      renderFullstackGrid();
+      updateMotionFilterCounts();
+      renderMotionGrid('all');
+      renderShowreelStage();
+      initOverviewHeroMotion();
+      observeScrollReveals();
+
+      const initialView = getViewFromHash();
+      if (initialView !== 'overview') {
+        switchView(initialView, false);
+      }
+    });
+  </script>
+</body>
+
+</html>
